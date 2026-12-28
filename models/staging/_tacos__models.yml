@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: stg_tacos__sales_daily
+    description: Daily sales by store and part of the day, with repeated rows removed.
+    columns:
+      - name: sales_daily_id
+        description: Unique key made from the date, the store and the part of the day.
+        data_tests:
+          - unique
+          - not_null
+      - name: sales_date
+        description: The business date.
+      - name: store_id
+        description: The store that made the sale.
+      - name: day_part
+        description: Breakfast, Lunch or Dinner.
+        data_tests:
+          - accepted_values:
+              values: ['Breakfast', 'Lunch', 'Dinner']
+      - name: net_sales
+        description: Sales after discounts, before tax.
+      - name: tickets
+        description: The number of orders.

@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: bat_store_sales_daily
+    description: Net sales and tickets for each store on each day. This is the table regional managers use.
+    columns:
+      - name: store_day_id
+        description: Unique key made from the store and the date.
+        data_tests:
+          - unique
+          - not_null
+      - name: sales_date
+        description: The business date.
+      - name: store_id
+        description: The store's unique ID.
+      - name: store_name
+        description: The store's name, or Unknown when the store is not in our store list.
+      - name: region
+        description: The store's region, or Unknown when the store is not in our store list.
+      - name: net_sales
+        description: Sales after discounts, before tax.
+      - name: tickets
+        description: The number of orders.
