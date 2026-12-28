@@ -1,4 +1,4 @@
-# The meaning of our numbers, in one place. We finish this file in Module 7.
+# The meaning of our numbers, in one place.
 version: '0.1'
 semantic_model:
 - name: tims_tacos_sales
@@ -38,3 +38,19 @@ semantic_model:
     label: Net Sales
     description: Sales after discounts, before tax.
     expression: SUM(store_sales_daily.net_sales)
+    ai_context:
+      synonyms:
+      - sales
+      - revenue
+  - name: tickets
+    label: Tickets
+    description: The number of orders.
+    expression: SUM(store_sales_daily.tickets)
+    ai_context:
+      synonyms:
+      - orders
+      - transactions
+  - name: average_ticket
+    label: Average Ticket
+    description: Net sales divided by tickets. Never an average of daily averages.
+    expression: SUM(store_sales_daily.net_sales) / NULLIF(SUM(store_sales_daily.tickets), 0)
