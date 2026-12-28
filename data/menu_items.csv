@@ -1,0 +1,31 @@
+MENU_ITEM_ID,ITEM_NAME,CATEGORY,SUBCATEGORY,CURRENT_PRICE,ITEM_COST,SIZE,ACTIVE_FLAG
+MI001,Chicken Burrito,Burrito,Chicken,9.99,3.10,Regular,Y
+MI002,Steak Burrito,Burrito,Steak,11.49,4.25,Regular,Y
+MI003,Carnitas Burrito,Burrito,Carnitas,10.99,3.85,Regular,Y
+MI004,Barbacoa Burrito,Burrito,Barbacoa,11.49,4.10,Regular,Y
+MI005,Veggie Burrito,Burrito,Veggie,8.99,2.40,Regular,Y
+MI006,Chicken Bowl,Bowl,Chicken,9.49,2.95,Regular,Y
+MI007,Steak Bowl,Bowl,Steak,10.99,4.05,Regular,Y
+MI008,Carnitas Bowl,Bowl,Carnitas,10.49,3.70,Regular,Y
+MI009,Barbacoa Bowl,Bowl,Barbacoa,10.99,3.95,Regular,Y
+MI010,Veggie Bowl,Bowl,Veggie,8.49,2.20,Regular,Y
+MI011,Chicken Tacos (3),Taco,Chicken,8.99,2.80,Regular,Y
+MI012,Steak Tacos (3),Taco,Steak,10.49,3.85,Regular,Y
+MI013,Carnitas Tacos (3),Taco,Carnitas,9.99,3.50,Regular,Y
+MI014,Veggie Tacos (3),Taco,Veggie,7.99,2.10,Regular,Y
+MI015,Chicken Salad,Salad,Chicken,9.49,3.00,Regular,Y
+MI016,Steak Salad,Salad,Steak,10.99,4.10,Regular,Y
+MI017,Chips & Salsa,Side,Chips,2.49,0.55,Regular,Y
+MI018,Chips & Guacamole,Side,Chips,4.49,1.20,Regular,Y
+MI019,Chips & Queso,Side,Chips,4.99,1.35,Regular,Y
+MI020,Chips & Trio,Side,Chips,6.49,1.85,Regular,Y
+MI021,Side of Rice,Side,Sides,1.99,0.30,Regular,Y
+MI022,Side of Beans,Side,Sides,1.99,0.35,Regular,Y
+MI023,Fountain Drink Reg,Drink,Fountain,2.79,0.45,Regular,Y
+MI024,Fountain Drink Lg,Drink,Fountain,3.29,0.55,Large,Y
+MI025,Bottled Water,Drink,Bottled,2.49,0.65,Regular,Y
+MI026,Mexican Coke,Drink,Bottled,3.49,1.20,Regular,Y
+MI027,Horchata,Drink,Specialty,3.99,0.95,Regular,Y
+MI028,Margarita,Drink,Alcohol,7.99,2.10,Regular,Y
+MI029,Cinnamon Churros ,Dessert,Churros,3.99,0.85,Regular,Y
+MI030,Tres Leches,Dessert,Cake,4.99,1.40,Regular,Y
