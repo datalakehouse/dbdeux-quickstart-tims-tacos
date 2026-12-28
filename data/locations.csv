@@ -1,41 +1,41 @@
-STORE_ID,"STORE_NAME",CITY,STATE_PROVINCE,COUNTRY,REGION,OPENED_DATE
-ST001,"Tim's Tacos - Charlotte Uptown",Charlotte,NC,US,Carolinas,2025-01-01
-ST002,"Tim's Tacos - Charlotte SouthPark",Charlotte,NC,US,Carolinas,2025-01-01
-ST003,"Tim's Tacos - Raleigh Downtown",Raleigh,NC,US,Carolinas,2025-01-01
-ST004,"Tim's Tacos - Durham",Durham,NC,US,Carolinas,2025-05-03
-ST005,"Tim's Tacos - Cary",Cary,NC,US,Carolinas,2025-03-13
-ST006,"Tim's Tacos - Greensboro",Greensboro,NC,US,Carolinas,2025-01-01
-ST007,"Tim's Tacos - Asheville",Asheville,NC,US,Carolinas,2025-01-01
-ST008,"Tim's Tacos - Wilmington",Wilmington,NC,US,Carolinas,2025-01-01
-ST009," Tim's Tacos - Fort Mill",Fort Mill,SC,US,Carolinas,2025-01-01
-ST010,"Tim's Tacos - Columbia",Columbia,SC,US,Carolinas,2025-05-10
-ST011,"Tim's Tacos - Charleston",Charleston,SC,US,Carolinas,2025-03-28
-ST012,"Tim's Tacos - Greenville",Greenville,SC,US,Carolinas,2025-01-17
-ST013,"Tim's Tacos - Atlanta Midtown",Atlanta,GA,US,Southeast,2025-02-25
-ST014,"Tim's Tacos - Atlanta Buckhead",Atlanta,GA,US,Southeast,2025-05-04
-ST015,"Tim's Tacos - Athens",Athens,GA,US,Southeast,2025-01-01
-ST016,"Tim's Tacos - Savannah",Savannah,GA,US,Southeast,2025-01-01
-ST017,"Tim's Tacos - Jacksonville",Jacksonville,FL,US,Southeast,2025-01-01
-ST018,"Tim's Tacos - Orlando",Orlando,FL,US,Southeast,2025-01-01
-ST019,"Tim's Tacos - Tampa",Tampa,FL,US,Southeast,2025-04-13
-ST020,"Tim's Tacos - Miami",Miami,FL,US,Southeast,2025-01-01
-ST021,"Tim's Tacos - Nashville",Nashville,TN,US,Southeast,2025-01-01
-ST022,"Tim's Tacos - Knoxville",Knoxville,TN,US,Southeast,2025-03-28
-ST023,"Tim's Tacos - Dallas Downtown",Dallas,TX,US,Texas,2025-02-24
-ST024,"Tim's Tacos - Dallas Uptown",Dallas,TX,US,Texas,2025-03-12
-ST025,"Tim's Tacos - Fort Worth",Fort Worth,TX,US,Texas,2025-04-12
-ST026,"Tim's Tacos - Plano",Plano,TX,US,Texas,2025-02-11
-ST027,"Tim's Tacos - Austin Downtown",Austin,TX,US,Texas,2025-02-08
-ST028,"Tim's Tacos - Austin South Lamar",Austin,TX,US,Texas,2025-01-01
-ST029,"Tim's Tacos - Houston Heights",Houston,TX,US,Texas,2025-04-23
-ST030,"Tim's Tacos - San Antonio",San Antonio,TX,US,Texas,2025-01-01
-ST031,"Tim's Tacos - Seattle Capitol Hill",Seattle,WA,US,Pacific Northwest,2025-02-09
-ST032,"Tim's Tacos - Bellevue",Bellevue,WA,US,Pacific Northwest,2025-01-01
-ST033,"Tim's Tacos - Tacoma",Tacoma,WA,US,Pacific Northwest,2025-04-17
-ST034,"Tim's Tacos - Portland Pearl",Portland,OR,US,Pacific Northwest,2025-01-01
-ST035,"Tim's Tacos - Portland Hawthorne",Portland,OR,US,Pacific Northwest,2025-04-14
-ST036,"Tim's Tacos - Toronto Downtown",Toronto,ON,CA,Canada-Ontario,2025-03-24
-ST037,"Tim's Tacos - Toronto Yonge-Eglinton",Toronto,ON,CA,Canada-Ontario,2025-01-27
-ST038,"Tim's Tacos - Mississauga",Mississauga,ON,CA,Canada-Ontario,2025-01-01
-ST039,"Tim's Tacos - Ottawa",Ottawa,ON,CA,Canada-Ontario,2025-01-01
-ST040,"Tim's Tacos - Hamilton",Hamilton,ON,CA,Canada-Ontario,2025-01-01
+STORE_ID,"STORE_NAME","STREET_ADDRESS",CITY,STATE_PROVINCE,POSTAL_CODE,COUNTRY,REGION,LATITUDE,LONGITUDE,SQUARE_FOOTAGE,DRIVE_THRU,DINE_IN_SEATS,OPENED_DATE,"MANAGER_NAME"
+ST001,"Tim's Tacos - Charlotte Uptown","201 N Tryon St",Charlotte,NC,28202,US,Carolinas,35.2271,-80.8431,2400,N,38,2025-01-01,"Marcus Reilly"
+ST002,"Tim's Tacos - Charlotte SouthPark","4400 Sharon Rd",Charlotte,NC,28211,US,Carolinas,35.1493,-80.8284,2800,Y,52,2025-01-01,"Tasha Coleman"
+ST003,"Tim's Tacos - Raleigh Downtown","320 Fayetteville St",Raleigh,NC,27601,US,Carolinas,35.7796,-78.6382,2200,N,36,2025-01-01,"Diego Martinez"
+ST004,"Tim's Tacos - Durham","1058 W Club Blvd",Durham,NC,27701,US,Carolinas,35.9940,-78.8986,2600,Y,44,2025-05-03,"Sarah O'Brien"
+ST005,"Tim's Tacos - Cary","1105 Walnut St",Cary,NC,27511,US,Carolinas,35.7915,-78.7811,2700,Y,50,2025-03-13,"James Patel"
+ST006,"Tim's Tacos - Greensboro","3326 W Friendly Ave",Greensboro,NC,27408,US,Carolinas,36.0726,-79.7920,2500,Y,46,2025-01-01,"Ashley Nguyen"
+ST007,"Tim's Tacos - Asheville","62 Haywood St",Asheville,NC,28801,US,Carolinas,35.5951,-82.5515,2100,N,34,2025-01-01,"Riley Cunningham"
+ST008,"Tim's Tacos - Wilmington","1110 Military Cutoff Rd",Wilmington,NC,28405,US,Carolinas,34.2257,-77.9447,2400,Y,42,2025-01-01,"Brandon Walsh"
+ST009," Tim's Tacos - Fort Mill","808 Crossroads Plaza",Fort Mill,SC,29708,US,Carolinas,35.0076,-80.9451,2900,Y,56,2025-01-01,"Jasmine Rivera"
+ST010,"Tim's Tacos - Columbia","2828 Devine St",Columbia,SC,29205,US,Carolinas,34.0007,-81.0348,2300,N,40,2025-05-10,"Kevin Park"
+ST011,"Tim's Tacos - Charleston","456 King St",Charleston,SC,29403,US,Carolinas,32.7765,-79.9311,2200,N,38,2025-03-28,"Olivia Bennett"
+ST012,"Tim's Tacos - Greenville","1117 S Main St",Greenville,SC,29601,US,Carolinas,34.8526,-82.3940,2400,Y,44,2025-01-17,"Christopher Wu"
+ST013,"Tim's Tacos - Atlanta Midtown","933 Peachtree St NE",Atlanta,GA,30309,US,Southeast,33.7838,-84.3848,2700,N,48,2025-02-25,"Andre Thompson"
+ST014,"Tim's Tacos - Atlanta Buckhead","3344 Peachtree Rd NE",Atlanta,GA,30326,US,Southeast,33.8484,-84.3781,2900,Y,54,2025-05-04,"Priya Shah"
+ST015,"Tim's Tacos - Athens","260 N Lumpkin St",Athens,GA,30601,US,Southeast,33.9519,-83.3576,2000,N,32,2025-01-01,"Tyler Brennan"
+ST016,"Tim's Tacos - Savannah","104 Whitaker St",Savannah,GA,31401,US,Southeast,32.0809,-81.0912,2100,N,36,2025-01-01,"Maya Robinson"
+ST017,"Tim's Tacos - Jacksonville","10500 San Jose Blvd",Jacksonville,FL,32257,US,Southeast,30.3322,-81.6557,2600,Y,48,2025-01-01,"Carlos Vega"
+ST018,"Tim's Tacos - Orlando","8001 S Orange Blossom Trl",Orlando,FL,32809,US,Southeast,28.5383,-81.3792,2800,Y,52,2025-01-01,"Hannah Mitchell"
+ST019,"Tim's Tacos - Tampa","2306 W Kennedy Blvd",Tampa,FL,33606,US,Southeast,27.9506,-82.4572,2500,Y,46,2025-04-13,"Devon Carter"
+ST020,"Tim's Tacos - Miami","1200 Brickell Ave",Miami,FL,33131,US,Southeast,25.7617,-80.1918,2400,N,42,2025-01-01,"Sofia Hernandez"
+ST021,"Tim's Tacos - Nashville","1701 Church St",Nashville,TN,37203,US,Southeast,36.1627,-86.7816,2700,Y,50,2025-01-01,"Nathaniel Cooper"
+ST022,"Tim's Tacos - Knoxville","8027 Kingston Pike",Knoxville,TN,37919,US,Southeast,35.9606,-83.9207,2300,Y,40,2025-03-28,"Ellie Foster"
+ST023,"Tim's Tacos - Dallas Downtown","1530 Main St",Dallas,TX,75201,US,Texas,32.7767,-96.7970,2500,N,44,2025-02-24,"Ramon Castillo"
+ST024,"Tim's Tacos - Dallas Uptown","2540 Cedar Springs Rd",Dallas,TX,75201,US,Texas,32.8001,-96.8044,2700,Y,48,2025-03-12,"Lauren Whitfield"
+ST025,"Tim's Tacos - Fort Worth","401 W 7th St",Fort Worth,TX,76102,US,Texas,32.7555,-97.3308,2400,Y,42,2025-04-12,"Garrett Holloway"
+ST026,"Tim's Tacos - Plano","8240 Preston Rd",Plano,TX,75024,US,Texas,33.0198,-96.6989,2900,Y,56,2025-02-11,"Aisha Khan"
+ST027,"Tim's Tacos - Austin Downtown","600 Congress Ave",Austin,TX,78701,US,Texas,30.2672,-97.7431,2300,N,40,2025-02-08,"Jonah Ellison"
+ST028,"Tim's Tacos - Austin South Lamar","2110 S Lamar Blvd",Austin,TX,78704,US,Texas,30.2434,-97.7686,2600,Y,46,2025-01-01,"Kira Ramos"
+ST029,"Tim's Tacos - Houston Heights","1703 Heights Blvd",Houston,TX,77008,US,Texas,29.7905,-95.4036,2500,Y,44,2025-04-23,"Beatrice Sanders"
+ST030,"Tim's Tacos - San Antonio","999 E Basse Rd",San Antonio,TX,78209,US,Texas,29.4241,-98.4936,2700,Y,50,2025-01-01,"Mateo Diaz"
+ST031,"Tim's Tacos - Seattle Capitol Hill","1401 Broadway",Seattle,WA,98122,US,Pacific Northwest,47.6253,-122.3222,2200,N,36,2025-02-09,"Skylar Henderson"
+ST032,"Tim's Tacos - Bellevue","575 Bellevue Way NE",Bellevue,WA,98004,US,Pacific Northwest,47.6101,-122.2015,2800,Y,52,2025-01-01,"Mei Lin"
+ST033,"Tim's Tacos - Tacoma","2502 N Proctor St",Tacoma,WA,98406,US,Pacific Northwest,47.2529,-122.4443,2300,Y,38,2025-04-17,"Trevor Olsen"
+ST034,"Tim's Tacos - Portland Pearl","1226 NW Glisan St",Portland,OR,97209,US,Pacific Northwest,45.5273,-122.6819,2400,N,42,2025-01-01,"Nora Whitaker"
+ST035,"Tim's Tacos - Portland Hawthorne","3434 SE Hawthorne Blvd",Portland,OR,97214,US,Pacific Northwest,45.5121,-122.6210,2100,N,36,2025-04-14,"Felix Ozawa"
+ST036,"Tim's Tacos - Toronto Downtown","220 Yonge St",Toronto,ON,M5B 2H1,CA,Canada-Ontario,43.6532,-79.3832,2600,N,46,2025-03-24,"Emma Lefebvre"
+ST037,"Tim's Tacos - Toronto Yonge-Eglinton","2300 Yonge St",Toronto,ON,M4P 1E4,CA,Canada-Ontario,43.7064,-79.3984,2400,N,40,2025-01-27,"Liam Donnelly"
+ST038,"Tim's Tacos - Mississauga","100 City Centre Dr",Mississauga,ON,L5B 2C9,CA,Canada-Ontario,43.5890,-79.6441,2700,Y,50,2025-01-01,"Anya Volkov"
+ST039,"Tim's Tacos - Ottawa","240 Sparks St",Ottawa,ON,K1P 5E2,CA,Canada-Ontario,45.4215,-75.6972,2500,N,44,2025-01-01,"Jackson Tremblay"
+ST040,"Tim's Tacos - Hamilton","127 King St E",Hamilton,ON,L8N 1A9,CA,Canada-Ontario,43.2557,-79.8711,2300,Y,38,2025-01-01,"Zara Williams"
