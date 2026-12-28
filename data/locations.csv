@@ -1,0 +1,41 @@
+STORE_ID,"STORE_NAME",CITY,STATE_PROVINCE,COUNTRY,REGION,OPENED_DATE
+ST001,"Tim's Tacos - Charlotte Uptown",Charlotte,NC,US,Carolinas,2025-01-01
+ST002,"Tim's Tacos - Charlotte SouthPark",Charlotte,NC,US,Carolinas,2025-01-01
+ST003,"Tim's Tacos - Raleigh Downtown",Raleigh,NC,US,Carolinas,2025-01-01
+ST004,"Tim's Tacos - Durham",Durham,NC,US,Carolinas,2025-05-03
+ST005,"Tim's Tacos - Cary",Cary,NC,US,Carolinas,2025-03-13
+ST006,"Tim's Tacos - Greensboro",Greensboro,NC,US,Carolinas,2025-01-01
+ST007,"Tim's Tacos - Asheville",Asheville,NC,US,Carolinas,2025-01-01
+ST008,"Tim's Tacos - Wilmington",Wilmington,NC,US,Carolinas,2025-01-01
+ST009," Tim's Tacos - Fort Mill",Fort Mill,SC,US,Carolinas,2025-01-01
+ST010,"Tim's Tacos - Columbia",Columbia,SC,US,Carolinas,2025-05-10
+ST011,"Tim's Tacos - Charleston",Charleston,SC,US,Carolinas,2025-03-28
+ST012,"Tim's Tacos - Greenville",Greenville,SC,US,Carolinas,2025-01-17
+ST013,"Tim's Tacos - Atlanta Midtown",Atlanta,GA,US,Southeast,2025-02-25
+ST014,"Tim's Tacos - Atlanta Buckhead",Atlanta,GA,US,Southeast,2025-05-04
+ST015,"Tim's Tacos - Athens",Athens,GA,US,Southeast,2025-01-01
+ST016,"Tim's Tacos - Savannah",Savannah,GA,US,Southeast,2025-01-01
+ST017,"Tim's Tacos - Jacksonville",Jacksonville,FL,US,Southeast,2025-01-01
+ST018,"Tim's Tacos - Orlando",Orlando,FL,US,Southeast,2025-01-01
+ST019,"Tim's Tacos - Tampa",Tampa,FL,US,Southeast,2025-04-13
+ST020,"Tim's Tacos - Miami",Miami,FL,US,Southeast,2025-01-01
+ST021,"Tim's Tacos - Nashville",Nashville,TN,US,Southeast,2025-01-01
+ST022,"Tim's Tacos - Knoxville",Knoxville,TN,US,Southeast,2025-03-28
+ST023,"Tim's Tacos - Dallas Downtown",Dallas,TX,US,Texas,2025-02-24
+ST024,"Tim's Tacos - Dallas Uptown",Dallas,TX,US,Texas,2025-03-12
+ST025,"Tim's Tacos - Fort Worth",Fort Worth,TX,US,Texas,2025-04-12
+ST026,"Tim's Tacos - Plano",Plano,TX,US,Texas,2025-02-11
+ST027,"Tim's Tacos - Austin Downtown",Austin,TX,US,Texas,2025-02-08
+ST028,"Tim's Tacos - Austin South Lamar",Austin,TX,US,Texas,2025-01-01
+ST029,"Tim's Tacos - Houston Heights",Houston,TX,US,Texas,2025-04-23
+ST030,"Tim's Tacos - San Antonio",San Antonio,TX,US,Texas,2025-01-01
+ST031,"Tim's Tacos - Seattle Capitol Hill",Seattle,WA,US,Pacific Northwest,2025-02-09
+ST032,"Tim's Tacos - Bellevue",Bellevue,WA,US,Pacific Northwest,2025-01-01
+ST033,"Tim's Tacos - Tacoma",Tacoma,WA,US,Pacific Northwest,2025-04-17
+ST034,"Tim's Tacos - Portland Pearl",Portland,OR,US,Pacific Northwest,2025-01-01
+ST035,"Tim's Tacos - Portland Hawthorne",Portland,OR,US,Pacific Northwest,2025-04-14
+ST036,"Tim's Tacos - Toronto Downtown",Toronto,ON,CA,Canada-Ontario,2025-03-24
+ST037,"Tim's Tacos - Toronto Yonge-Eglinton",Toronto,ON,CA,Canada-Ontario,2025-01-27
+ST038,"Tim's Tacos - Mississauga",Mississauga,ON,CA,Canada-Ontario,2025-01-01
+ST039,"Tim's Tacos - Ottawa",Ottawa,ON,CA,Canada-Ontario,2025-01-01
+ST040,"Tim's Tacos - Hamilton",Hamilton,ON,CA,Canada-Ontario,2025-01-01

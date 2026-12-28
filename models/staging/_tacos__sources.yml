@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: tacos_raw
+    description: Raw sales and store data for Tim's Tacos, 2025-01-01 to 2026-03-31.
+    database: "{{ var('source_database', 'DLH_RAW_TIMS_TACOS') }}"
+    schema: "{{ var('source_schema', 'PUBLIC') }}"
+    tables:
+      - name: LOCATIONS
+        description: One row per store. There are 40 stores.
+        columns:
+          - name: STORE_ID
+            description: The store's unique ID, such as ST001.
+
+      # Module 4, Step 4.2: we add the SALES_DAILY table here.
