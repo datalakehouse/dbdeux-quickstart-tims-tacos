@@ -1,0 +1,26 @@
+PROMO_ID,PROMO_NAME,PROMO_TYPE,START_DATE,END_DATE,DISCOUNT_VALUE,DISCOUNT_UNIT,APPLICABLE_CATEGORY,APPLICABLE_ITEM_ID,DESCRIPTION
+PR001,Queso Mondays,FreeItem,2025-01-06,2026-03-31,4.99,dollars,Side,MI019,Free Chips & Queso with any burrito on Mondays
+PR002,BOGO Tacos Tuesday,BOGO,2025-01-07,2026-03-31,50.00,pct,Taco,,"Buy one taco order, get one 50% off, Tuesdays"
+PR003,Carnitas Launch,PctOff,2025-04-01,2025-04-30,20.00,pct,Burrito,MI003,20% off Carnitas Burrito for launch month
+PR004,Loyalty Gold Bonus,PctOff,2025-01-01,2026-03-31,15.00,pct,,,15% off entire order for Gold tier loyalty members
+PR005,Spring Refresh,PctOff,2025-03-15,2025-04-14,10.00,pct,Salad,,10% off all salads for spring
+PR006,Mother's Day Special,DollarsOff,2025-05-09,2025-05-11,5.00,dollars,,,$5 off orders $25+ for Mother's Day weekend
+PR007,Memorial Day BOGO,BOGO,2025-05-23,2025-05-26,50.00,pct,Burrito,,"BOGO 50% off burritos, Memorial Day weekend"
+PR008,Summer Drink Combo,DollarsOff,2025-06-01,2025-08-31,1.50,dollars,Drink,,$1.50 off any large drink with entree
+PR009,July 4th Cookout,PctOff,2025-07-01,2025-07-07,15.00,pct,,,"15% off catering orders, Independence Day week"
+PR010,Canada Day,PctOff,2025-07-01,2025-07-01,10.00,pct,,,"10% off in CA stores, Canada Day"
+PR011,Back to School,DollarsOff,2025-08-15,2025-09-15,2.00,dollars,Bowl,,$2 off bowls during back-to-school
+PR012,Labor Day Weekend,PctOff,2025-08-30,2025-09-01,12.00,pct,,,"12% off entire order, Labor Day weekend"
+PR013,Hispanic Heritage Month,PctOff,2025-09-15,2025-10-15,8.00,pct,Burrito,,8% off all burritos for Hispanic Heritage Month
+PR014,Halloween Treats,FreeItem,2025-10-28,2025-10-31,3.99,dollars,Dessert,MI029,"Free Churros with any order, Halloween week"
+PR015,Thanksgiving US,PctOff,2025-11-24,2025-11-30,10.00,pct,,,"10% off, Thanksgiving week (US stores)"
+PR016,Thanksgiving CA,PctOff,2025-10-13,2025-10-13,10.00,pct,,,"10% off, Canadian Thanksgiving (CA stores)"
+PR017,Black Friday Burrito,DollarsOff,2025-11-28,2025-11-28,3.00,dollars,Burrito,,"$3 off any burrito, Black Friday"
+PR018,Cyber Monday Mobile,PctOff,2025-12-01,2025-12-01,15.00,pct,,,"15% off mobile orders, Cyber Monday"
+PR019,Holiday Catering,PctOff,2025-12-01,2025-12-23,20.00,pct,,,20% off catering orders for the holidays
+PR020,New Year New Bowl,PctOff,2026-01-01,2026-01-31,10.00,pct,Bowl,,10% off bowls for January
+PR021,Super Bowl Sunday,PctOff,2026-02-08,2026-02-08,15.00,pct,,,15% off catering for the big game
+PR022,Valentine's Day,DollarsOff,2026-02-13,2026-02-14,5.00,dollars,,,$5 off orders $30+ for Valentine's
+PR023,President's Day,PctOff,2026-02-16,2026-02-16,10.00,pct,,,"10% off all orders, President's Day"
+PR024,Family Day CA,PctOff,2026-02-16,2026-02-16,10.00,pct,,,"10% off all orders, Family Day (CA-Ontario)"
+PR025,St. Patrick's Day,PctOff,2026-03-17,2026-03-17,12.00,pct,,,"12% off all orders, St. Patrick's Day"
