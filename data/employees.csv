@@ -1,0 +1,475 @@
+EMPLOYEE_ID,FIRST_NAME,LAST_NAME,HOME_STORE_ID,ROLE,HOURLY_RATE,HIRE_DATE,TERMINATION_DATE,EMAIL,PHONE,ACTIVE_FLAG
+DF0001,Eliana,Cooper,ST001,Manager,24.57,2024-12-25,,eliana.cooper1@timstacos.com,(281) 438-2654,Y
+DF0002,Kayla,Rose,ST001,Assistant Manager,19.41,2024-12-21,,kayla.rose2@timstacos.com,473-918-2169,Y
+DF0003,Dylan,Wilson,ST001,Shift Lead,18.09,2024-12-27,,dylan.wilson3@timstacos.com,4768554598,Y
+DF0004,Stella,Coleman,ST001,Shift Lead,17.34,2024-12-31,,stella.coleman4@timstacos.com,(610) 474-2084,Y
+DF0005,Luna,Reyes,ST001,Cook,15.43,2024-12-17,,luna.reyes5@timstacos.com,8586693340,Y
+DF0006,Faith,Yamamoto,ST001,Cashier,15.31,2024-12-14,,faith.yamamoto6@timstacos.com,7976086930,Y
+DF0007,Christopher,Watson,ST001,Cook,15.99,2024-12-31,,christopher.watson7@timstacos.com,(356) 842-3621,Y
+DF0008,Joshua,Cooper,ST001,Cashier,15.08,2024-12-13,,joshua.cooper8@timstacos.com,(741) 457-1188,Y
+DF0009,Carter,Wilson,ST001,Cook,16.50,2024-12-12,,carter.wilson9@timstacos.com,5006453591,Y
+DF0010,Owen,Park,ST001,Cashier,15.96,2024-12-27,,owen.park10@timstacos.com,3088405889,Y
+DF0011,Leo,Lewis,ST001,Cook,15.31,2024-12-27,,leo.lewis11@timstacos.com,9977431009,Y
+DF0012,Benjamin,Edwards,ST002,Manager,25.60,2024-12-30,,benjamin.edwards12@timstacos.com,(745) 984-3060,Y
+DF0013,Kevin,Wright,ST002,Assistant Manager,19.41,2024-12-16,,kevin.wright13@timstacos.com,(633) 416-9835,Y
+DF0014,Nora,Lewis,ST002,Shift Lead,18.07,2024-12-20,,nora.lewis14@timstacos.com,(865) 582-8177,Y
+DF0015,Kai,Grant,ST002,Shift Lead,17.37,2024-12-30,,kai.grant15@timstacos.com,8027674770,Y
+DF0016,Aaliyah,Diaz,ST002,Cashier,15.56,2024-12-31,,aaliyah.diaz16@timstacos.com,232-538-2160,Y
+DF0017,Grace,Walker,ST002,Cashier,14.82,2024-12-28,,grace.walker17@timstacos.com,(784) 790-8744,Y
+DF0018,Kevin,Singh,ST002,Cashier,14.79,2024-12-29,,kevin.singh18@timstacos.com,(562) 633-7735,Y
+DF0019,Paige,Chen,ST002,Cashier,15.51,2024-12-12,,paige.chen19@timstacos.com,612-945-6559,Y
+DF0020,Camila,Nguyen,ST002,Cashier,14.79,2024-12-15,,camila.nguyen20@timstacos.com,6323875563,Y
+DF0021,Valentina,Diaz,ST002,Cashier,15.16,2024-12-15,,valentina.diaz21@timstacos.com,867-753-1241,Y
+DF0022,Zoe,Morales,ST002,Cook,15.33,2024-12-17,,zoe.morales22@timstacos.com,6102603697,Y
+DF0023,Eliana,Quinn,ST003,Manager,24.83,2024-12-31,2025-11-30,eliana.quinn23@timstacos.com,(755) 262-6138,N
+DF0024,Leo,Williams,ST003,Assistant Manager,19.39,2024-12-16,,leo.williams24@timstacos.com,390-270-2113,Y
+DF0025,Evan,Shah,ST003,Shift Lead,17.18,2024-12-14,,evan.shah25@timstacos.com,808-240-2343,Y
+DF0026,Malik,Young,ST003,Shift Lead,17.78,2024-12-24,,malik.young26@timstacos.com,933-521-4910,Y
+DF0027,Chloe,Ramos,ST003,Shift Lead,17.69,2024-12-30,,chloe.ramos27@timstacos.com,,Y
+DF0028,Luna,Foster,ST003,Cook,15.15,2024-12-26,,luna.foster28@timstacos.com,3355572127,Y
+DF0029,Jasmine,Phillips,ST003,Cashier,14.74,2024-12-15,2025-12-23,jasmine.phillips29@timstacos.com,(826) 869-9666,N
+DF0030,Harper,Garcia,ST003,Cook,16.88,2024-12-28,,harper.garcia30@timstacos.com,309-960-3546,Y
+DF0031,Mateo,Lin,ST003,Cook,16.44,2024-12-26,,mateo.lin31@timstacos.com,(470) 717-9004,Y
+DF0032,Xavier,Chen,ST003,Cook,15.18,2024-12-19,,xavier.chen32@timstacos.com,(245) 203-6464,Y
+DF0033,Miles,Park,ST003,Cashier,14.74,2024-12-18,,miles.park33@timstacos.com,(637) 774-1158,Y
+DF0034,Aria,Reed,ST004,Manager,25.05,2025-05-02,,aria.reed34@timstacos.com,(415) 898-5088,Y
+DF0035,Jacob,Yamamoto,ST004,Assistant Manager,21.21,2025-04-20,,jacob.yamamoto35@timstacos.com,(967) 358-4878,Y
+DF0036,Savannah,Johnson,ST004,Shift Lead,18.32,2025-05-03,,savannah.johnson36@timstacos.com,540-621-5065,Y
+DF0037,Santiago,Garcia,ST004,Shift Lead,17.57,2025-05-02,,santiago.garcia37@timstacos.com,(427) 404-8541,Y
+DF0038,Skyler,Mitchell,ST004,Cashier,14.83,2025-04-12,,skyler.mitchell38@timstacos.com,536-485-2137,Y
+DF0039,Grace,Rodriguez,ST004,Cook,16.28,2025-04-21,,grace.rodriguez39@timstacos.com,(749) 539-1452,Y
+DF0040,Gabriel,Johnson,ST004,Cook,16.16,2025-04-25,,gabriel.johnson40@timstacos.com,,Y
+DF0041,Jackson,Reyes,ST004,Cashier,15.15,2025-04-17,2026-02-24,jackson.reyes41@timstacos.com,790-394-5173,N
+DF0042,Aaliyah,White,ST004,Cook,16.85,2025-04-16,,aaliyah.white42@timstacos.com,(959) 954-4228,Y
+DF0043,Austin,Roberts,ST004,Cashier,15.43,2025-04-12,,austin.roberts43@timstacos.com,(937) 507-9308,Y
+DF0044,Nathan,Sanchez,ST005,Manager,25.52,2025-03-08,,nathan.sanchez44@timstacos.com,(508) 615-9977,Y
+DF0045,Harper,Phillips,ST005,Assistant Manager,19.53,2025-02-23,,harper.phillips45@timstacos.com,(529) 676-8238,Y
+DF0046,Emma,Watson,ST005,Shift Lead,17.71,2025-03-08,2025-10-04,emma.watson46@timstacos.com,(490) 727-6491,N
+DF0047,Nia,Reed,ST005,Shift Lead,17.34,2025-03-07,,nia.reed47@timstacos.com,247-450-8784,Y
+DF0048,Ryan,Diaz,ST005,Shift Lead,17.68,2025-02-21,,ryan.diaz48@timstacos.com,(935) 913-7291,Y
+DF0049,Faith,Hernandez,ST005,Cook,16.31,2025-03-13,,faith.hernandez49@timstacos.com,(988) 309-7965,Y
+DF0050,Savannah,White,ST005,Cashier,15.20,2025-02-24,,savannah.white50@timstacos.com,324-667-3184,Y
+DF0051,Nathan,Williams,ST005,Cook,16.98,2025-02-22,,nathan.williams51@timstacos.com,9736539270,Y
+DF0052,Xavier,Wright,ST005,Cashier,15.17,2025-03-08,,xavier.wright52@timstacos.com,(686) 660-5246,Y
+DF0053,Stella,Perez,ST005,Cashier,15.65,2025-02-25,2025-10-19,stella.perez53@timstacos.com,4444818206,N
+DF0054,Evan,Patel,ST005,Cook,15.67,2025-02-24,,evan.patel54@timstacos.com,354-436-7275,Y
+DF0055,Aubrey,Lin,ST006,Manager,25.75,2024-12-20,,aubrey.lin55@timstacos.com,(798) 912-1320,Y
+DF0056,Riley,Zhang,ST006,Assistant Manager,19.95,2025-01-01,,riley.zhang56@timstacos.com,(505) 971-7389,Y
+DF0057,Sofia,Smith,ST006,Shift Lead,17.81,2024-12-15,,sofia.smith57@timstacos.com,(425) 699-4595,Y
+DF0058,Layla,Bryant,ST006,Shift Lead,17.58,2024-12-11,,layla.bryant58@timstacos.com,(614) 941-3704,Y
+DF0059,Zion,Hayes,ST006,Cook,16.96,2024-12-15,,zion.hayes59@timstacos.com,,Y
+DF0060,Luna,Bryant,ST006,Cook,15.17,2024-12-19,,luna.bryant60@timstacos.com,672-386-1823,Y
+DF0061,Isaac,Lopez,ST006,Cashier,15.18,2024-12-22,,isaac.lopez61@timstacos.com,(588) 484-7906,Y
+DF0062,Benjamin,Tran,ST006,Cook,15.04,2024-12-15,,benjamin.tran62@timstacos.com,558-429-2124,Y
+DF0063,Naomi,Castillo,ST006,Cook,16.51,2024-12-25,,naomi.castillo63@timstacos.com,220-836-3496,Y
+DF0064,Kevin,Gonzalez,ST006,Cook,16.13,2024-12-26,,kevin.gonzalez64@timstacos.com,4629857043,Y
+DF0065,Jeremiah,Lewis,ST007,Manager,24.61,2024-12-12,,jeremiah.lewis65@timstacos.com,913-991-5941,Y
+DF0066,Maria,Grant,ST007,Assistant Manager,20.99,2024-12-14,,maria.grant66@timstacos.com,(555) 745-8018,Y
+DF0067,Austin,Walsh,ST007,Shift Lead,17.97,2025-01-01,,austin.walsh67@timstacos.com,(701) 308-8102,Y
+DF0068,Miles,Thompson,ST007,Shift Lead,18.06,2024-12-19,,miles.thompson68@timstacos.com,734-866-5425,Y
+DF0069,Zion,Wilson,ST007,Cashier,15.66,2024-12-18,,zion.wilson69@timstacos.com,9488065397,Y
+DF0070,Faith,Fischer,ST007,Cashier,14.92,2024-12-18,,faith.fischer70@timstacos.com,675-783-7209,Y
+DF0071,Leah,Rivera,ST007,Cashier,14.77,2024-12-26,,leah.rivera71@timstacos.com,4645485581,Y
+DF0072,Olivia,Perez,ST007,Cook,16.11,2024-12-16,,olivia.perez72@timstacos.com,(287) 447-7658,Y
+DF0073,Riley,Morales,ST007,Cashier,15.54,2024-12-12,,riley.morales73@timstacos.com,(658) 217-2524,Y
+DF0074,Jocelyn,Nguyen,ST007,Cashier,14.96,2024-12-14,,jocelyn.nguyen74@timstacos.com,7667436632,Y
+DF0075,Quinn,Wright,ST007,Cook,15.66,2024-12-18,,quinn.wright75@timstacos.com,457-436-2976,Y
+DF0076,Hunter,Grant,ST007,Cook,16.49,2024-12-27,,hunter.grant76@timstacos.com,956-695-5530,Y
+DF0077,Adrian,Wilson,ST008,Manager,24.69,2024-12-31,,adrian.wilson77@timstacos.com,(766) 499-3068,Y
+DF0078,Rafael,Walker,ST008,Assistant Manager,19.26,2025-01-01,,rafael.walker78@timstacos.com,(680) 690-8216,Y
+DF0079,Asher,Owens,ST008,Shift Lead,18.41,2024-12-17,2025-04-13,asher.owens79@timstacos.com,266-610-9056,N
+DF0080,David,Hughes,ST008,Shift Lead,18.22,2024-12-23,,david.hughes80@timstacos.com,454-321-7818,Y
+DF0081,Sarah,Martinez,ST008,Shift Lead,18.16,2024-12-20,,sarah.martinez81@timstacos.com,6535048025,Y
+DF0082,Michael,Coleman,ST008,Cashier,15.41,2024-12-29,,michael.coleman82@timstacos.com,(412) 840-4457,Y
+DF0083,Benjamin,Jackson,ST008,Cashier,14.86,2024-12-15,,benjamin.jackson83@timstacos.com,202-618-8381,Y
+DF0084,Kevin,Quinn,ST008,Cashier,14.55,2024-12-23,,kevin.quinn84@timstacos.com,(919) 664-2166,Y
+DF0085,Zoe,Park,ST008,Cashier,15.68,2024-12-12,,zoe.park85@timstacos.com,(402) 635-2880,Y
+DF0086,Mira,Hughes,ST008,Cashier,15.86,2024-12-28,,mira.hughes86@timstacos.com,369-514-5728,Y
+DF0087,Kennedy,Ramos,ST008,Cashier,15.55,2024-12-24,,kennedy.ramos87@timstacos.com,7056482317,Y
+DF0088,Violet,Tanaka,ST008,Cashier,15.60,2024-12-13,,violet.tanaka88@timstacos.com,293-434-1339,Y
+DF0089,Malik,Tanaka,ST009,Manager,25.45,2024-12-17,,malik.tanaka89@timstacos.com,(681) 556-7690,Y
+DF0090,Nathan,Garcia,ST009,Assistant Manager,21.14,2024-12-22,,nathan.garcia90@timstacos.com,7074957561,Y
+DF0091,Lola,Carter,ST009,Shift Lead,17.68,2024-12-22,,lola.carter91@timstacos.com,318-991-7622,Y
+DF0092,Skyler,Anderson,ST009,Shift Lead,17.99,2024-12-15,,skyler.anderson92@timstacos.com,2553929494,Y
+DF0093,Rafael,Wallace,ST009,Cashier,15.44,2024-12-31,,rafael.wallace93@timstacos.com,762-334-5719,Y
+DF0094,Olivia,Walker,ST009,Cook,15.24,2024-12-12,,olivia.walker94@timstacos.com,(445) 926-3594,Y
+DF0095,Adrian,Wright,ST009,Cook,15.82,2024-12-25,,adrian.wright95@timstacos.com,(316) 672-2924,Y
+DF0096,David,Wallace,ST009,Cook,16.87,2024-12-23,,david.wallace96@timstacos.com,4796258905,Y
+DF0097,Faith,Thompson,ST009,Cashier,15.33,2024-12-20,,faith.thompson97@timstacos.com,813-720-3236,Y
+DF0098,Grace,Smith,ST009,Cashier,15.01,2024-12-16,,grace.smith98@timstacos.com,202-489-5891,Y
+DF0099,Riley,Wong,ST010,Manager,25.07,2025-04-30,,riley.wong99@timstacos.com,(914) 444-7274,Y
+DF0100,Samuel,Singh,ST010,Assistant Manager,19.11,2025-04-25,,samuel.singh100@timstacos.com,(590) 595-3492,Y
+DF0101,Amelia,Hayes,ST010,Shift Lead,17.75,2025-04-22,,amelia.hayes101@timstacos.com,3026502633,Y
+DF0102,Kayla,Bennett,ST010,Shift Lead,18.08,2025-04-27,,kayla.bennett102@timstacos.com,(358) 276-8692,Y
+DF0103,Gabriel,Robinson,ST010,Shift Lead,17.93,2025-04-28,,gabriel.robinson103@timstacos.com,(536) 890-9742,Y
+DF0104,Hunter,Walker,ST010,Cashier,15.81,2025-05-09,,hunter.walker104@timstacos.com,(440) 846-5708,Y
+DF0105,Quinn,Fischer,ST010,Cook,15.87,2025-05-07,,quinn.fischer105@timstacos.com,(920) 302-8269,Y
+DF0106,Harper,Bryant,ST010,Cook,15.09,2025-05-09,,harper.bryant106@timstacos.com,583-641-3385,Y
+DF0107,Jordan,Young,ST010,Cook,16.36,2025-05-05,,jordan.young107@timstacos.com,280-824-7267,Y
+DF0108,Evan,Wallace,ST010,Cashier,15.87,2025-05-06,,evan.wallace108@timstacos.com,853-460-8529,Y
+DF0109,Adrian,Torres,ST010,Cashier,15.85,2025-04-19,,adrian.torres109@timstacos.com,2756526661,Y
+DF0110,Harper,Stewart,ST010,Cook,16.38,2025-04-26,,harper.stewart110@timstacos.com,(403) 593-8916,Y
+DF0111,Adrian,Young,ST011,Manager,25.80,2025-03-27,,adrian.young111@timstacos.com,(963) 708-5689,Y
+DF0112,Eva,Rogers,ST011,Assistant Manager,19.55,2025-03-22,,eva.rogers112@timstacos.com,(894) 973-3240,Y
+DF0113,Wyatt,Castillo,ST011,Shift Lead,17.46,2025-03-14,,wyatt.castillo113@timstacos.com,,Y
+DF0114,Chloe,Fischer,ST011,Shift Lead,18.36,2025-03-18,,chloe.fischer114@timstacos.com,(379) 405-3165,Y
+DF0115,Victoria,Rose,ST011,Shift Lead,17.80,2025-03-20,,victoria.rose115@timstacos.com,(463) 693-5835,Y
+DF0116,Isaiah,Gonzalez,ST011,Cook,15.94,2025-03-26,,isaiah.gonzalez116@timstacos.com,431-892-7511,Y
+DF0117,Savannah,Yamamoto,ST011,Cashier,15.05,2025-03-16,,savannah.yamamoto117@timstacos.com,,Y
+DF0118,Kayla,Russell,ST011,Cashier,15.51,2025-03-07,,kayla.russell118@timstacos.com,590-853-7086,Y
+DF0119,Eva,Tran,ST011,Cashier,14.54,2025-03-11,,eva.tran119@timstacos.com,8244262035,Y
+DF0120,Kennedy,Ramos,ST011,Cook,16.30,2025-03-25,,kennedy.ramos120@timstacos.com,238-511-9071,Y
+DF0121,Evan,Wilson,ST011,Cashier,14.70,2025-03-14,,evan.wilson121@timstacos.com,9609139850,Y
+DF0122,Amelia,Russell,ST012,Manager,24.83,2025-01-03,,amelia.russell122@timstacos.com,(571) 301-7018,Y
+DF0123,Mira,Rogers,ST012,Assistant Manager,19.15,2025-01-09,,mira.rogers123@timstacos.com,325-665-2501,Y
+DF0124,Mira,Brooks,ST012,Shift Lead,17.08,2025-01-07,2026-01-15,mira.brooks124@timstacos.com,328-778-4362,N
+DF0125,Elliot,Lopez,ST012,Shift Lead,18.22,2025-01-10,,elliot.lopez125@timstacos.com,3518101046,Y
+DF0126,Daniel,Hayes,ST012,Shift Lead,17.81,2025-01-12,,daniel.hayes126@timstacos.com,226-334-1243,Y
+DF0127,Santiago,Morales,ST012,Cashier,15.38,2025-01-17,,santiago.morales127@timstacos.com,253-329-7897,Y
+DF0128,Quinn,Cooper,ST012,Cook,15.95,2025-01-06,,quinn.cooper128@timstacos.com,3116629254,Y
+DF0129,Maya,Castillo,ST012,Cook,16.45,2024-12-27,2025-11-27,maya.castillo129@timstacos.com,6698581510,N
+DF0130,Tessa,Shah,ST012,Cook,15.85,2025-01-14,,tessa.shah130@timstacos.com,6542752323,Y
+DF0131,Daniel,Cooper,ST012,Cashier,14.69,2024-12-29,,daniel.cooper131@timstacos.com,(761) 929-6327,Y
+DF0132,Owen,Lopez,ST013,Manager,25.15,2025-02-18,,owen.lopez132@timstacos.com,6646087815,Y
+DF0133,Hunter,Stewart,ST013,Assistant Manager,19.78,2025-02-17,2025-06-30,hunter.stewart133@timstacos.com,3569038770,N
+DF0134,Brooklyn,Tanaka,ST013,Shift Lead,17.14,2025-02-14,,brooklyn.tanaka134@timstacos.com,(769) 261-6400,Y
+DF0135,Jordan,Rogers,ST013,Shift Lead,18.31,2025-02-12,,jordan.rogers135@timstacos.com,(938) 252-5712,Y
+DF0136,Jacob,Garcia,ST013,Shift Lead,17.87,2025-02-19,,jacob.garcia136@timstacos.com,693-429-2773,Y
+DF0137,Lucas,Russell,ST013,Cook,15.23,2025-02-17,,lucas.russell137@timstacos.com,(639) 774-1430,Y
+DF0138,Natalia,Patel,ST013,Cook,15.06,2025-02-17,2025-07-30,natalia.patel138@timstacos.com,(516) 547-6751,N
+DF0139,Luna,Shah,ST013,Cook,15.14,2025-02-05,,luna.shah139@timstacos.com,(293) 964-9691,Y
+DF0140,Joseph,Thompson,ST013,Cook,15.68,2025-02-14,,joseph.thompson140@timstacos.com,5329952391,Y
+DF0141,David,Jackson,ST013,Cashier,15.63,2025-02-24,,david.jackson141@timstacos.com,(478) 653-7947,Y
+DF0142,Julian,Smith,ST013,Cashier,14.91,2025-02-09,,julian.smith142@timstacos.com,640-313-5640,Y
+DF0143,Marcus,Walker,ST013,Cook,16.05,2025-02-16,2025-10-18,marcus.walker143@timstacos.com,604-813-1897,N
+DF0144,Quinn,Tanaka,ST014,Manager,24.76,2025-04-22,2025-08-11,quinn.tanaka144@timstacos.com,4357126802,N
+DF0145,Julia,Brooks,ST014,Assistant Manager,20.15,2025-05-02,,julia.brooks145@timstacos.com,(789) 639-7626,Y
+DF0146,Joseph,Quinn,ST014,Shift Lead,17.17,2025-05-04,,joseph.quinn146@timstacos.com,(375) 832-8538,Y
+DF0147,Zion,Rose,ST014,Shift Lead,17.13,2025-05-01,2026-01-04,zion.rose147@timstacos.com,803-610-9584,N
+DF0148,Quinn,Robinson,ST014,Cashier,14.83,2025-04-29,,quinn.robinson148@timstacos.com,848-316-9693,Y
+DF0149,Wyatt,Rodriguez,ST014,Cashier,15.03,2025-04-14,,wyatt.rodriguez149@timstacos.com,(441) 305-3399,Y
+DF0150,Eli,Hughes,ST014,Cashier,15.64,2025-04-14,,eli.hughes150@timstacos.com,991-843-9095,Y
+DF0151,Luna,Thomas,ST014,Cashier,15.52,2025-04-16,,luna.thomas151@timstacos.com,(839) 530-6179,Y
+DF0152,Austin,Tran,ST014,Cashier,15.16,2025-04-25,,austin.tran152@timstacos.com,(805) 257-6766,Y
+DF0153,Hudson,Torres,ST014,Cook,15.90,2025-05-03,,hudson.torres153@timstacos.com,4932782479,Y
+DF0154,Isaac,Tran,ST015,Manager,25.25,2024-12-31,,isaac.tran154@timstacos.com,5519312381,Y
+DF0155,Eli,Castillo,ST015,Assistant Manager,19.62,2024-12-18,,eli.castillo155@timstacos.com,(736) 735-3600,Y
+DF0156,Zion,Phillips,ST015,Shift Lead,17.58,2024-12-22,2025-05-09,zion.phillips156@timstacos.com,(253) 846-6482,N
+DF0157,Lucas,Santos,ST015,Shift Lead,17.43,2024-12-11,2025-05-22,lucas.santos157@timstacos.com,(817) 353-6461,N
+DF0158,Zion,Rodriguez,ST015,Shift Lead,17.47,2024-12-12,,zion.rodriguez158@timstacos.com,(601) 332-2388,Y
+DF0159,Javier,Roberts,ST015,Cook,16.63,2024-12-11,2025-10-13,javier.roberts159@timstacos.com,(956) 901-9624,N
+DF0160,Levi,Rose,ST015,Cook,15.04,2024-12-23,,levi.rose160@timstacos.com,419-549-8967,Y
+DF0161,Christopher,Hughes,ST015,Cook,15.15,2024-12-29,2025-09-17,christopher.hughes161@timstacos.com,7529569626,N
+DF0162,Victoria,Hayes,ST015,Cashier,15.40,2024-12-28,,victoria.hayes162@timstacos.com,909-989-3712,Y
+DF0163,Aria,Singh,ST015,Cook,15.73,2024-12-25,,aria.singh163@timstacos.com,(825) 491-8355,Y
+DF0164,Evan,Reed,ST015,Cook,16.93,2024-12-17,,evan.reed164@timstacos.com,(398) 576-8218,Y
+DF0165,Grayson,Sanchez,ST015,Cashier,15.25,2024-12-19,,grayson.sanchez165@timstacos.com,(404) 819-3267,Y
+DF0166,Tessa,Grant,ST016,Manager,24.93,2024-12-27,2025-07-18,tessa.grant166@timstacos.com,725-350-8167,N
+DF0167,Sebastian,Thomas,ST016,Assistant Manager,21.21,2025-01-01,,sebastian.thomas167@timstacos.com,6057147126,Y
+DF0168,Benjamin,Russell,ST016,Shift Lead,17.34,2024-12-22,,benjamin.russell168@timstacos.com,(931) 865-6493,Y
+DF0169,Christopher,Carter,ST016,Shift Lead,17.43,2024-12-17,,christopher.carter169@timstacos.com,(342) 977-8685,Y
+DF0170,Aaliyah,Edwards,ST016,Shift Lead,17.03,2024-12-26,,aaliyah.edwards170@timstacos.com,(761) 944-9647,Y
+DF0171,Samuel,Phillips,ST016,Cashier,14.86,2024-12-29,2025-12-09,samuel.phillips171@timstacos.com,629-854-8489,N
+DF0172,Maria,Wilson,ST016,Cook,15.03,2024-12-16,,maria.wilson172@timstacos.com,(935) 347-5772,Y
+DF0173,Maya,Rogers,ST016,Cashier,14.86,2024-12-19,,maya.rogers173@timstacos.com,884-287-9576,Y
+DF0174,Austin,Williams,ST016,Cook,16.09,2024-12-16,,austin.williams174@timstacos.com,(599) 681-1713,Y
+DF0175,Paige,Garcia,ST017,Manager,25.66,2024-12-22,,paige.garcia175@timstacos.com,560-759-6546,Y
+DF0176,Eli,Torres,ST017,Assistant Manager,21.45,2024-12-17,2025-06-28,eli.torres176@timstacos.com,(338) 264-8498,N
+DF0177,Aria,Lewis,ST017,Shift Lead,18.33,2024-12-22,,aria.lewis177@timstacos.com,(727) 607-9897,Y
+DF0178,Amelia,Lee,ST017,Shift Lead,17.43,2024-12-31,,amelia.lee178@timstacos.com,(539) 479-3039,Y
+DF0179,Julia,Shah,ST017,Shift Lead,18.11,2024-12-20,,julia.shah179@timstacos.com,3917089151,Y
+DF0180,Savannah,White,ST017,Cashier,14.90,2024-12-30,,savannah.white180@timstacos.com,(280) 640-3956,Y
+DF0181,Isaac,Garcia,ST017,Cashier,14.62,2024-12-11,,isaac.garcia181@timstacos.com,656-817-7981,Y
+DF0182,Julian,Rodriguez,ST017,Cashier,15.17,2024-12-21,2025-10-14,julian.rodriguez182@timstacos.com,(645) 481-1939,N
+DF0183,James,Watson,ST017,Cashier,15.70,2024-12-11,2025-04-14,james.watson183@timstacos.com,231-346-8179,N
+DF0184,Evan,Rose,ST017,Cashier,15.04,2024-12-14,,evan.rose184@timstacos.com,,Y
+DF0185,James,Scott,ST018,Manager,24.97,2024-12-24,,james.scott185@timstacos.com,316-226-4048,Y
+DF0186,Jayden,Yamamoto,ST018,Assistant Manager,19.29,2024-12-24,,jayden.yamamoto186@timstacos.com,(419) 826-5678,Y
+DF0187,Layla,Lewis,ST018,Shift Lead,17.18,2024-12-30,,layla.lewis187@timstacos.com,9306552438,Y
+DF0188,Tessa,Reyes,ST018,Shift Lead,18.00,2024-12-30,,tessa.reyes188@timstacos.com,4975073580,Y
+DF0189,Zoe,Johnson,ST018,Shift Lead,18.19,2024-12-16,,zoe.johnson189@timstacos.com,405-342-4878,Y
+DF0190,Amari,Rose,ST018,Cashier,15.33,2024-12-21,2025-10-10,amari.rose190@timstacos.com,7643322412,N
+DF0191,Oscar,Vargas,ST018,Cook,16.05,2024-12-19,,oscar.vargas191@timstacos.com,(275) 328-6194,Y
+DF0192,Kai,Torres,ST018,Cashier,15.52,2024-12-21,,kai.torres192@timstacos.com,998-764-3981,Y
+DF0193,Chloe,Tanaka,ST018,Cook,16.01,2024-12-31,,chloe.tanaka193@timstacos.com,(730) 356-5982,Y
+DF0194,Isaac,Martinez,ST018,Cashier,15.02,2024-12-16,,isaac.martinez194@timstacos.com,(280) 456-4216,Y
+DF0195,Lola,Perez,ST018,Cook,15.25,2024-12-23,,lola.perez195@timstacos.com,(295) 714-3762,Y
+DF0196,Aria,Zhang,ST019,Manager,24.90,2025-04-07,,aria.zhang196@timstacos.com,(626) 832-1496,Y
+DF0197,Mila,Wong,ST019,Assistant Manager,19.72,2025-04-04,,mila.wong197@timstacos.com,9016155873,Y
+DF0198,Nora,Coleman,ST019,Shift Lead,17.24,2025-03-31,,nora.coleman198@timstacos.com,4085483353,Y
+DF0199,Oscar,Reyes,ST019,Shift Lead,18.10,2025-04-02,,oscar.reyes199@timstacos.com,(333) 978-7070,Y
+DF0200,Camila,Reyes,ST019,Cashier,14.86,2025-04-10,2026-01-21,camila.reyes200@timstacos.com,453-344-2586,N
+DF0201,Tyler,Smith,ST019,Cook,15.50,2025-04-08,,tyler.smith201@timstacos.com,(791) 938-6123,Y
+DF0202,Diego,Wallace,ST019,Cook,16.99,2025-03-30,2026-01-15,diego.wallace202@timstacos.com,5157091379,N
+DF0203,Leo,Thompson,ST019,Cashier,15.95,2025-04-07,,leo.thompson203@timstacos.com,(249) 251-5609,Y
+DF0204,Victoria,Tran,ST019,Cook,15.57,2025-04-13,,victoria.tran204@timstacos.com,(641) 337-5333,Y
+DF0205,Riley,Shah,ST019,Cashier,15.05,2025-04-01,,riley.shah205@timstacos.com,775-399-6939,Y
+DF0206,Ava,Santos,ST019,Cashier,15.26,2025-03-27,,ava.santos206@timstacos.com,838-896-2946,Y
+DF0207,Caleb,Scott,ST019,Cashier,15.06,2025-04-03,,caleb.scott207@timstacos.com,(574) 973-3363,Y
+DF0208,Liam,Thompson,ST020,Manager,24.72,2024-12-16,,liam.thompson208@timstacos.com,827-526-3662,Y
+DF0209,Maya,Ramos,ST020,Assistant Manager,20.48,2024-12-16,,maya.ramos209@timstacos.com,(745) 701-5911,Y
+DF0210,Alexa,Russell,ST020,Shift Lead,17.50,2024-12-29,,alexa.russell210@timstacos.com,(797) 515-1436,Y
+DF0211,Gabriel,Zhang,ST020,Shift Lead,17.34,2024-12-31,,gabriel.zhang211@timstacos.com,(374) 736-7229,Y
+DF0212,Noah,Nguyen,ST020,Shift Lead,17.05,2024-12-29,,noah.nguyen212@timstacos.com,651-521-7861,Y
+DF0213,Nora,Lin,ST020,Cook,15.82,2024-12-13,,nora.lin213@timstacos.com,(953) 944-2020,Y
+DF0214,Liam,Lin,ST020,Cashier,15.34,2024-12-11,,liam.lin214@timstacos.com,5855213837,Y
+DF0215,Lincoln,Robinson,ST020,Cashier,15.32,2024-12-11,,lincoln.robinson215@timstacos.com,(938) 897-5331,Y
+DF0216,Eliana,Nguyen,ST020,Cashier,14.92,2024-12-23,,eliana.nguyen216@timstacos.com,504-989-5735,Y
+DF0217,Nora,Walker,ST020,Cashier,14.98,2024-12-21,,nora.walker217@timstacos.com,(938) 480-5715,Y
+DF0218,Nia,Wong,ST020,Cashier,15.07,2024-12-20,2025-04-29,nia.wong218@timstacos.com,(991) 349-5758,N
+DF0219,Jackson,Taylor,ST020,Cook,16.31,2024-12-17,,jackson.taylor219@timstacos.com,751-477-5450,Y
+DF0220,Isabella,Tran,ST021,Manager,24.65,2024-12-28,,isabella.tran220@timstacos.com,763-361-7666,Y
+DF0221,Victoria,Tran,ST021,Assistant Manager,20.19,2024-12-26,,victoria.tran221@timstacos.com,(494) 528-5676,Y
+DF0222,Xavier,Fischer,ST021,Shift Lead,17.98,2024-12-25,,xavier.fischer222@timstacos.com,9402383868,Y
+DF0223,Stella,Johnson,ST021,Shift Lead,18.40,2024-12-31,,stella.johnson223@timstacos.com,(606) 707-4052,Y
+DF0224,Valentina,Quinn,ST021,Cashier,15.82,2025-01-01,,valentina.quinn224@timstacos.com,817-309-6489,Y
+DF0225,Mira,Wong,ST021,Cashier,15.29,2024-12-28,,mira.wong225@timstacos.com,(679) 479-4159,Y
+DF0226,Isabella,Jackson,ST021,Cook,16.46,2024-12-12,,isabella.jackson226@timstacos.com,390-214-6523,Y
+DF0227,Luna,Lee,ST021,Cashier,14.76,2024-12-12,2025-04-29,luna.lee227@timstacos.com,(637) 727-6372,N
+DF0228,Elena,Henderson,ST021,Cashier,15.22,2024-12-25,,elena.henderson228@timstacos.com,592-441-8319,Y
+DF0229,Isabella,Ramos,ST021,Cashier,15.37,2024-12-14,2025-05-13,isabella.ramos229@timstacos.com,869-568-4871,N
+DF0230,Kennedy,Reed,ST021,Cashier,14.74,2024-12-11,,kennedy.reed230@timstacos.com,9209886095,Y
+DF0231,Miles,Quinn,ST021,Cook,15.74,2024-12-25,,miles.quinn231@timstacos.com,336-689-3509,Y
+DF0232,Valentina,Edwards,ST022,Manager,25.29,2025-03-12,2026-03-17,valentina.edwards232@timstacos.com,(279) 777-2838,N
+DF0233,Wyatt,Walsh,ST022,Assistant Manager,19.51,2025-03-11,,wyatt.walsh233@timstacos.com,535-732-8239,Y
+DF0234,Elliot,Walker,ST022,Shift Lead,17.14,2025-03-12,,elliot.walker234@timstacos.com,2566643161,Y
+DF0235,Kayla,Young,ST022,Shift Lead,17.09,2025-03-14,,kayla.young235@timstacos.com,(515) 940-1356,Y
+DF0236,Sebastian,Anderson,ST022,Shift Lead,18.12,2025-03-10,,sebastian.anderson236@timstacos.com,633-552-2044,Y
+DF0237,Aubrey,Cooper,ST022,Cook,16.97,2025-03-13,,aubrey.cooper237@timstacos.com,618-384-3218,Y
+DF0238,Paige,Smith,ST022,Cook,15.75,2025-03-16,,paige.smith238@timstacos.com,5865842314,Y
+DF0239,Natalia,Wong,ST022,Cook,15.27,2025-03-17,,natalia.wong239@timstacos.com,750-602-9664,Y
+DF0240,Ethan,Anderson,ST022,Cook,16.51,2025-03-19,,ethan.anderson240@timstacos.com,9367577948,Y
+DF0241,Skyler,Mitchell,ST022,Cashier,14.87,2025-03-17,2026-01-15,skyler.mitchell241@timstacos.com,393-942-2848,N
+DF0242,Maya,Brooks,ST022,Cashier,14.86,2025-03-26,,maya.brooks242@timstacos.com,234-657-1797,Y
+DF0243,Aria,Shah,ST022,Cook,15.88,2025-03-11,,aria.shah243@timstacos.com,994-257-3295,Y
+DF0244,Harper,Hernandez,ST023,Manager,25.98,2025-02-08,,harper.hernandez244@timstacos.com,507-481-1998,Y
+DF0245,Marcus,Johnson,ST023,Assistant Manager,20.56,2025-02-11,,marcus.johnson245@timstacos.com,(248) 552-7244,Y
+DF0246,Hunter,Smith,ST023,Shift Lead,17.61,2025-02-15,,hunter.smith246@timstacos.com,9727508758,Y
+DF0247,Ethan,Ramos,ST023,Shift Lead,18.29,2025-02-20,,ethan.ramos247@timstacos.com,(259) 775-7761,Y
+DF0248,Lucas,Williams,ST023,Cook,15.27,2025-02-17,,lucas.williams248@timstacos.com,538-862-2295,Y
+DF0249,Tessa,Russell,ST023,Cashier,14.64,2025-02-18,,tessa.russell249@timstacos.com,586-889-1647,Y
+DF0250,Eliana,Yamamoto,ST023,Cook,15.43,2025-02-18,,eliana.yamamoto250@timstacos.com,(540) 510-1251,Y
+DF0251,Eliana,Grant,ST023,Cook,16.49,2025-02-09,,eliana.grant251@timstacos.com,(912) 818-4350,Y
+DF0252,Evan,Wright,ST023,Cashier,14.98,2025-02-15,,evan.wright252@timstacos.com,7468646886,Y
+DF0253,James,Watson,ST023,Cashier,15.82,2025-02-10,,james.watson253@timstacos.com,939-680-6246,Y
+DF0254,Alexa,Park,ST024,Manager,25.33,2025-02-22,,alexa.park254@timstacos.com,(627) 502-3497,Y
+DF0255,Eva,Sanchez,ST024,Assistant Manager,20.42,2025-03-05,,eva.sanchez255@timstacos.com,8709016530,Y
+DF0256,Skyler,Walker,ST024,Shift Lead,18.45,2025-02-20,,skyler.walker256@timstacos.com,(671) 372-6770,Y
+DF0257,Owen,Wong,ST024,Shift Lead,17.73,2025-02-23,,owen.wong257@timstacos.com,(260) 736-1554,Y
+DF0258,Ava,Chen,ST024,Shift Lead,18.15,2025-02-27,,ava.chen258@timstacos.com,845-436-2113,Y
+DF0259,Adrian,Lopez,ST024,Cook,16.01,2025-03-01,,adrian.lopez259@timstacos.com,853-882-8916,Y
+DF0260,Alexa,Anderson,ST024,Cashier,15.30,2025-02-27,,alexa.anderson260@timstacos.com,742-939-5501,Y
+DF0261,Grayson,Brooks,ST024,Cook,16.00,2025-02-19,,grayson.brooks261@timstacos.com,3833092578,Y
+DF0262,Evan,Lee,ST024,Cashier,15.43,2025-03-04,,evan.lee262@timstacos.com,(473) 606-2294,Y
+DF0263,Jocelyn,Thompson,ST024,Cashier,15.35,2025-03-05,2025-12-14,jocelyn.thompson263@timstacos.com,282-869-1519,N
+DF0264,Mira,Roberts,ST025,Manager,25.35,2025-04-09,,mira.roberts264@timstacos.com,(243) 435-4463,Y
+DF0265,Nora,Young,ST025,Assistant Manager,20.19,2025-04-11,,nora.young265@timstacos.com,(900) 487-9897,Y
+DF0266,Amelia,Johnson,ST025,Shift Lead,18.39,2025-04-02,,amelia.johnson266@timstacos.com,412-801-3362,Y
+DF0267,Oscar,Scott,ST025,Shift Lead,18.39,2025-04-03,,oscar.scott267@timstacos.com,446-780-7375,Y
+DF0268,Logan,Roberts,ST025,Shift Lead,17.58,2025-04-08,,logan.roberts268@timstacos.com,(905) 941-2284,Y
+DF0269,Jackson,Chen,ST025,Cashier,14.65,2025-04-05,,jackson.chen269@timstacos.com,(548) 819-7499,Y
+DF0270,Isaac,Bryant,ST025,Cashier,15.45,2025-03-29,,isaac.bryant270@timstacos.com,5647667150,Y
+DF0271,Noah,Sanchez,ST025,Cashier,14.63,2025-03-24,2025-09-08,noah.sanchez271@timstacos.com,452-930-2204,N
+DF0272,Javier,Hughes,ST025,Cashier,15.61,2025-04-02,,javier.hughes272@timstacos.com,2932056050,Y
+DF0273,Riley,Patel,ST025,Cook,15.20,2025-04-10,,riley.patel273@timstacos.com,659-770-9395,Y
+DF0274,Amari,Fischer,ST025,Cook,15.71,2025-04-10,,amari.fischer274@timstacos.com,(532) 594-1202,Y
+DF0275,Christopher,Patel,ST026,Manager,24.95,2025-01-27,,christopher.patel275@timstacos.com,371-645-5521,Y
+DF0276,Khloe,Diaz,ST026,Assistant Manager,19.90,2025-02-04,,khloe.diaz276@timstacos.com,(707) 808-4203,Y
+DF0277,Christopher,Ramos,ST026,Shift Lead,17.01,2025-01-30,,christopher.ramos277@timstacos.com,8355896399,Y
+DF0278,Julia,Henderson,ST026,Shift Lead,17.45,2025-01-23,,julia.henderson278@timstacos.com,(405) 690-6147,Y
+DF0279,Jeremiah,Reyes,ST026,Cook,15.58,2025-01-22,,jeremiah.reyes279@timstacos.com,7894486339,Y
+DF0280,Sebastian,Scott,ST026,Cashier,15.05,2025-01-24,,sebastian.scott280@timstacos.com,758-384-1440,Y
+DF0281,Kennedy,Lin,ST026,Cook,15.88,2025-02-02,,kennedy.lin281@timstacos.com,(270) 618-9180,Y
+DF0282,Harper,Morales,ST026,Cook,15.51,2025-02-07,,harper.morales282@timstacos.com,(586) 275-8357,Y
+DF0283,Khloe,Shah,ST026,Cashier,15.30,2025-01-29,,khloe.shah283@timstacos.com,5689189796,Y
+DF0284,Zion,Edwards,ST026,Cook,15.22,2025-02-04,,zion.edwards284@timstacos.com,(563) 370-1725,Y
+DF0285,Mira,Shah,ST026,Cashier,15.95,2025-02-01,2025-08-23,mira.shah285@timstacos.com,(640) 308-1172,N
+DF0286,Amari,Vargas,ST027,Manager,24.66,2025-01-26,,amari.vargas286@timstacos.com,(287) 318-3321,Y
+DF0287,Isaiah,Thompson,ST027,Assistant Manager,20.96,2025-01-23,,isaiah.thompson287@timstacos.com,6872998178,Y
+DF0288,Kai,Reyes,ST027,Shift Lead,17.10,2025-02-07,,kai.reyes288@timstacos.com,(317) 223-6620,Y
+DF0289,Nia,Jenkins,ST027,Shift Lead,18.39,2025-02-01,,nia.jenkins289@timstacos.com,7653636422,Y
+DF0290,Kennedy,Mitchell,ST027,Cook,16.60,2025-01-19,,kennedy.mitchell290@timstacos.com,855-873-8080,Y
+DF0291,Penelope,Lewis,ST027,Cashier,15.17,2025-01-26,,penelope.lewis291@timstacos.com,9214194371,Y
+DF0292,Omar,Cooper,ST027,Cook,16.15,2025-01-22,,omar.cooper292@timstacos.com,533-401-8496,Y
+DF0293,Nathan,Walker,ST027,Cook,16.06,2025-01-19,,nathan.walker293@timstacos.com,5978257431,Y
+DF0294,Jackson,Rogers,ST027,Cook,16.69,2025-01-20,,jackson.rogers294@timstacos.com,889-922-5873,Y
+DF0295,Marcus,Edwards,ST027,Cook,16.34,2025-01-29,,marcus.edwards295@timstacos.com,512-319-3999,Y
+DF0296,Daniel,Watson,ST027,Cashier,15.08,2025-01-20,,daniel.watson296@timstacos.com,592-633-4043,Y
+DF0297,Lincoln,Johnson,ST027,Cashier,15.33,2025-01-24,,lincoln.johnson297@timstacos.com,391-522-8389,Y
+DF0298,Naomi,Wallace,ST028,Manager,25.11,2024-12-17,2025-04-01,naomi.wallace298@timstacos.com,6547003740,N
+DF0299,Sarah,Martinez,ST028,Assistant Manager,19.73,2024-12-24,,sarah.martinez299@timstacos.com,495-372-8492,Y
+DF0300,Ryan,Wallace,ST028,Shift Lead,17.82,2024-12-29,,ryan.wallace300@timstacos.com,(474) 993-9898,Y
+DF0301,James,Wong,ST028,Shift Lead,18.23,2024-12-31,,james.wong301@timstacos.com,(651) 759-4580,Y
+DF0302,Camila,Nguyen,ST028,Cook,15.60,2024-12-31,,camila.nguyen302@timstacos.com,5562898193,Y
+DF0303,Charlotte,Morales,ST028,Cashier,14.81,2024-12-14,,charlotte.morales303@timstacos.com,(927) 824-8015,Y
+DF0304,Christopher,Lin,ST028,Cashier,15.72,2024-12-31,,christopher.lin304@timstacos.com,(745) 487-9827,Y
+DF0305,Omar,Quinn,ST028,Cook,15.58,2024-12-24,,omar.quinn305@timstacos.com,(726) 895-2560,Y
+DF0306,Rafael,Singh,ST028,Cook,16.84,2024-12-24,,rafael.singh306@timstacos.com,(329) 918-3174,Y
+DF0307,Oscar,Rivera,ST028,Cook,16.66,2024-12-11,,oscar.rivera307@timstacos.com,3457915402,Y
+DF0308,Kayla,Walker,ST029,Manager,24.99,2025-04-23,,kayla.walker308@timstacos.com,(950) 295-8511,Y
+DF0309,Olivia,Rogers,ST029,Assistant Manager,21.13,2025-04-06,,olivia.rogers309@timstacos.com,6394169105,Y
+DF0310,Sofia,Phillips,ST029,Shift Lead,17.51,2025-04-05,2026-02-24,sofia.phillips310@timstacos.com,696-551-1793,N
+DF0311,Alexa,Grant,ST029,Shift Lead,18.39,2025-04-18,,alexa.grant311@timstacos.com,2006384314,Y
+DF0312,Xavier,Hayes,ST029,Shift Lead,18.32,2025-04-14,,xavier.hayes312@timstacos.com,480-295-6905,Y
+DF0313,Jasmine,Jenkins,ST029,Cashier,14.58,2025-04-03,,jasmine.jenkins313@timstacos.com,9169734836,Y
+DF0314,Brooklyn,Foster,ST029,Cashier,14.50,2025-04-08,,brooklyn.foster314@timstacos.com,807-431-9510,Y
+DF0315,Adrian,Bennett,ST029,Cook,16.39,2025-04-20,,adrian.bennett315@timstacos.com,(632) 910-3165,Y
+DF0316,Eva,Santos,ST029,Cook,15.18,2025-04-20,,eva.santos316@timstacos.com,576-506-3246,Y
+DF0317,Sebastian,Henderson,ST029,Cashier,15.46,2025-04-02,,sebastian.henderson317@timstacos.com,743-776-1138,Y
+DF0318,Dylan,Taylor,ST029,Cashier,15.03,2025-04-17,,dylan.taylor318@timstacos.com,(355) 621-8248,Y
+DF0319,Joshua,Reyes,ST030,Manager,25.69,2024-12-25,,joshua.reyes319@timstacos.com,286-454-5668,Y
+DF0320,Nora,Bryant,ST030,Assistant Manager,21.12,2024-12-11,,nora.bryant320@timstacos.com,(410) 730-9348,Y
+DF0321,Jeremiah,Quinn,ST030,Shift Lead,17.97,2024-12-25,,jeremiah.quinn321@timstacos.com,3154469185,Y
+DF0322,Ava,Williams,ST030,Shift Lead,18.33,2025-01-01,,ava.williams322@timstacos.com,(524) 335-7337,Y
+DF0323,Luna,Smith,ST030,Cashier,15.05,2024-12-11,2025-04-14,luna.smith323@timstacos.com,682-988-2195,N
+DF0324,Adrian,Park,ST030,Cashier,14.82,2024-12-31,,adrian.park324@timstacos.com,(607) 718-5693,Y
+DF0325,Leo,Smith,ST030,Cook,15.85,2024-12-20,,leo.smith325@timstacos.com,749-750-3501,Y
+DF0326,Hudson,Edwards,ST030,Cook,16.02,2024-12-26,,hudson.edwards326@timstacos.com,(359) 749-6353,Y
+DF0327,Miles,Cooper,ST030,Cashier,14.97,2024-12-19,2025-10-27,miles.cooper327@timstacos.com,(444) 259-5005,N
+DF0328,Nathan,Johnson,ST031,Manager,24.68,2025-02-05,,nathan.johnson328@timstacos.com,(367) 708-6680,Y
+DF0329,Santiago,Park,ST031,Assistant Manager,19.42,2025-02-05,,santiago.park329@timstacos.com,(475) 950-2934,Y
+DF0330,Amari,Roberts,ST031,Shift Lead,18.21,2025-02-01,,amari.roberts330@timstacos.com,4699292262,Y
+DF0331,Levi,Rose,ST031,Shift Lead,17.08,2025-01-22,,levi.rose331@timstacos.com,361-461-2685,Y
+DF0332,Nia,Gonzalez,ST031,Shift Lead,17.34,2025-01-24,,nia.gonzalez332@timstacos.com,212-450-1753,Y
+DF0333,Jayden,Hughes,ST031,Cook,15.36,2025-02-08,,jayden.hughes333@timstacos.com,(931) 958-7870,Y
+DF0334,Faith,Smith,ST031,Cook,16.83,2025-01-30,,faith.smith334@timstacos.com,279-785-7108,Y
+DF0335,Nia,Chen,ST031,Cashier,14.77,2025-01-24,,nia.chen335@timstacos.com,(610) 270-8620,Y
+DF0336,Samuel,Reed,ST031,Cashier,14.99,2025-01-23,,samuel.reed336@timstacos.com,5774055777,Y
+DF0337,Riley,Nguyen,ST032,Manager,24.73,2024-12-19,,riley.nguyen337@timstacos.com,754-554-1157,Y
+DF0338,Aaliyah,Sanchez,ST032,Assistant Manager,21.12,2024-12-23,,aaliyah.sanchez338@timstacos.com,742-443-7878,Y
+DF0339,Aubrey,Hernandez,ST032,Shift Lead,18.07,2024-12-30,,aubrey.hernandez339@timstacos.com,437-732-7767,Y
+DF0340,Jasmine,Thompson,ST032,Shift Lead,18.46,2024-12-30,2026-01-14,jasmine.thompson340@timstacos.com,(717) 336-7461,N
+DF0341,Aubrey,Tanaka,ST032,Cook,16.32,2024-12-28,,aubrey.tanaka341@timstacos.com,467-522-7438,Y
+DF0342,Penelope,Rivera,ST032,Cashier,14.98,2024-12-24,,penelope.rivera342@timstacos.com,407-339-2785,Y
+DF0343,Dylan,Thomas,ST032,Cook,15.93,2024-12-19,,dylan.thomas343@timstacos.com,566-988-4401,Y
+DF0344,Kennedy,Park,ST032,Cook,16.70,2024-12-30,,kennedy.park344@timstacos.com,902-511-1660,Y
+DF0345,Theo,Rivera,ST032,Cashier,14.72,2024-12-25,,theo.rivera345@timstacos.com,(605) 725-1802,Y
+DF0346,Gabriel,Johnson,ST032,Cook,15.06,2024-12-20,2025-05-11,gabriel.johnson346@timstacos.com,(769) 966-5093,N
+DF0347,Jasmine,Edwards,ST033,Manager,25.37,2025-04-09,,jasmine.edwards347@timstacos.com,(276) 222-2056,Y
+DF0348,Mira,Taylor,ST033,Assistant Manager,21.02,2025-04-15,,mira.taylor348@timstacos.com,(539) 325-1699,Y
+DF0349,Asher,Jenkins,ST033,Shift Lead,18.39,2025-04-04,,asher.jenkins349@timstacos.com,(604) 708-1483,Y
+DF0350,Joshua,Johnson,ST033,Shift Lead,17.53,2025-04-12,,joshua.johnson350@timstacos.com,656-352-1567,Y
+DF0351,Maya,Nguyen,ST033,Cashier,15.47,2025-04-02,2026-01-13,maya.nguyen351@timstacos.com,7636901999,N
+DF0352,Christopher,Smith,ST033,Cashier,14.80,2025-04-01,,christopher.smith352@timstacos.com,756-219-7266,Y
+DF0353,Jacob,Vargas,ST033,Cashier,15.32,2025-04-02,,jacob.vargas353@timstacos.com,7797146269,Y
+DF0354,Elena,Bryant,ST033,Cashier,14.98,2025-04-10,,elena.bryant354@timstacos.com,997-487-1959,Y
+DF0355,Kevin,Williams,ST033,Cashier,15.04,2025-03-30,,kevin.williams355@timstacos.com,(363) 302-5060,Y
+DF0356,Gianna,Wilson,ST033,Cook,16.63,2025-04-16,,gianna.wilson356@timstacos.com,(424) 789-7363,Y
+DF0357,Omar,Rogers,ST034,Manager,25.92,2024-12-14,,omar.rogers357@timstacos.com,392-704-9882,Y
+DF0358,Layla,Carter,ST034,Assistant Manager,19.23,2024-12-25,2025-07-06,layla.carter358@timstacos.com,(220) 739-8831,N
+DF0359,Scarlett,Hayes,ST034,Shift Lead,17.51,2024-12-27,,scarlett.hayes359@timstacos.com,(531) 260-1359,Y
+DF0360,Omar,Hernandez,ST034,Shift Lead,18.16,2024-12-16,,omar.hernandez360@timstacos.com,(274) 582-7481,Y
+DF0361,Isaiah,Ramos,ST034,Cashier,14.98,2024-12-27,,isaiah.ramos361@timstacos.com,(647) 854-8982,Y
+DF0362,Eli,Yamamoto,ST034,Cook,16.39,2024-12-13,,eli.yamamoto362@timstacos.com,(428) 881-3872,Y
+DF0363,Paige,Quinn,ST034,Cashier,14.69,2025-01-01,,paige.quinn363@timstacos.com,(786) 600-1530,Y
+DF0364,Hunter,Martinez,ST034,Cashier,15.46,2024-12-29,,hunter.martinez364@timstacos.com,(344) 539-2274,Y
+DF0365,Hunter,Jenkins,ST034,Cook,16.27,2024-12-30,,hunter.jenkins365@timstacos.com,(886) 854-6500,Y
+DF0366,Gabriel,Lin,ST034,Cashier,14.87,2024-12-30,2025-11-09,gabriel.lin366@timstacos.com,3109371020,N
+DF0367,Sofia,Vargas,ST035,Manager,25.68,2025-03-27,,sofia.vargas367@timstacos.com,(903) 430-3664,Y
+DF0368,Savannah,Carter,ST035,Assistant Manager,19.74,2025-04-04,,savannah.carter368@timstacos.com,307-275-6600,Y
+DF0369,Javier,Jackson,ST035,Shift Lead,18.10,2025-03-28,,javier.jackson369@timstacos.com,(295) 546-8909,Y
+DF0370,Julia,Jenkins,ST035,Shift Lead,17.91,2025-04-01,,julia.jenkins370@timstacos.com,303-539-4367,Y
+DF0371,Jordan,Wright,ST035,Cook,16.44,2025-03-28,2026-01-13,jordan.wright371@timstacos.com,488-504-4891,N
+DF0372,Madison,Wright,ST035,Cook,16.68,2025-04-10,,madison.wright372@timstacos.com,203-637-2435,Y
+DF0373,Natalia,Vargas,ST035,Cook,15.40,2025-04-14,,natalia.vargas373@timstacos.com,853-498-2342,Y
+DF0374,Carter,Reed,ST035,Cashier,15.68,2025-03-30,,carter.reed374@timstacos.com,8764712493,Y
+DF0375,Jayden,Kim,ST035,Cook,15.74,2025-04-02,,jayden.kim375@timstacos.com,6562455313,Y
+DF0376,Gabriel,Martinez,ST035,Cook,16.67,2025-03-27,2025-12-18,gabriel.martinez376@timstacos.com,970-913-2584,N
+DF0377,Scarlett,Wong,ST035,Cashier,15.12,2025-03-27,,scarlett.wong377@timstacos.com,262-596-9561,Y
+DF0378,Leo,Zhang,ST036,Manager,25.85,2025-03-06,,leo.zhang378@timstacos.com,(835) 350-2970,Y
+DF0379,Kai,Johnson,ST036,Assistant Manager,21.37,2025-03-19,,kai.johnson379@timstacos.com,(397) 329-1699,Y
+DF0380,Noah,Tanaka,ST036,Shift Lead,17.30,2025-03-04,,noah.tanaka380@timstacos.com,809-464-6238,Y
+DF0381,Zion,Cooper,ST036,Shift Lead,17.13,2025-03-07,,zion.cooper381@timstacos.com,5334829514,Y
+DF0382,Valentina,Bennett,ST036,Shift Lead,18.18,2025-03-05,,valentina.bennett382@timstacos.com,(629) 315-7790,Y
+DF0383,Luna,Foster,ST036,Cook,16.85,2025-03-06,,luna.foster383@timstacos.com,(492) 748-6633,Y
+DF0384,Gabriel,Santos,ST036,Cashier,15.48,2025-03-06,,gabriel.santos384@timstacos.com,(238) 376-5512,Y
+DF0385,Michael,Shah,ST036,Cook,15.08,2025-03-14,,michael.shah385@timstacos.com,(250) 963-8785,Y
+DF0386,Willow,Russell,ST036,Cashier,14.53,2025-03-15,,willow.russell386@timstacos.com,7039122609,Y
+DF0387,Eva,Henderson,ST036,Cashier,14.95,2025-03-10,,eva.henderson387@timstacos.com,(528) 475-7828,Y
+DF0388,Brooklyn,Lee,ST036,Cook,15.88,2025-03-11,,brooklyn.lee388@timstacos.com,(977) 728-7126,Y
+DF0389,Levi,Jackson,ST036,Cashier,14.60,2025-03-08,,levi.jackson389@timstacos.com,9997361474,Y
+DF0390,Grace,Russell,ST037,Manager,25.74,2025-01-11,,grace.russell390@timstacos.com,3268971500,Y
+DF0391,Layla,Thomas,ST037,Assistant Manager,19.44,2025-01-12,,layla.thomas391@timstacos.com,(558) 552-3679,Y
+DF0392,Gabriel,Fischer,ST037,Shift Lead,17.43,2025-01-15,,gabriel.fischer392@timstacos.com,785-998-4511,Y
+DF0393,Mira,Martinez,ST037,Shift Lead,18.02,2025-01-19,,mira.martinez393@timstacos.com,(725) 220-1145,Y
+DF0394,Chloe,Johnson,ST037,Cashier,15.40,2025-01-27,,chloe.johnson394@timstacos.com,822-512-5511,Y
+DF0395,Javier,Rodriguez,ST037,Cashier,15.19,2025-01-21,,javier.rodriguez395@timstacos.com,8937337506,Y
+DF0396,Aaliyah,Watson,ST037,Cook,17.00,2025-01-16,,aaliyah.watson396@timstacos.com,(808) 823-5631,Y
+DF0397,Camila,Vargas,ST037,Cashier,14.60,2025-01-19,,camila.vargas397@timstacos.com,(483) 467-5895,Y
+DF0398,Liam,Morales,ST037,Cashier,15.85,2025-01-08,,liam.morales398@timstacos.com,5278973292,Y
+DF0399,Naomi,Wallace,ST037,Cashier,16.00,2025-01-19,,naomi.wallace399@timstacos.com,(614) 597-1578,Y
+DF0400,Stella,Yamamoto,ST038,Manager,24.77,2024-12-29,,stella.yamamoto400@timstacos.com,9584643999,Y
+DF0401,Wyatt,Roberts,ST038,Assistant Manager,20.64,2024-12-25,,wyatt.roberts401@timstacos.com,9625147889,Y
+DF0402,Isabella,Russell,ST038,Shift Lead,17.39,2024-12-23,,isabella.russell402@timstacos.com,3206811879,Y
+DF0403,Malik,Diaz,ST038,Shift Lead,17.71,2024-12-26,,malik.diaz403@timstacos.com,8975909680,Y
+DF0404,Asher,Hughes,ST038,Cashier,14.71,2024-12-26,,asher.hughes404@timstacos.com,7836683346,Y
+DF0405,Oscar,Kim,ST038,Cashier,15.67,2024-12-17,2025-08-04,oscar.kim405@timstacos.com,3815201950,N
+DF0406,Elliot,Jenkins,ST038,Cook,16.15,2024-12-27,,elliot.jenkins406@timstacos.com,9819982442,Y
+DF0407,Julia,Stewart,ST038,Cook,15.81,2024-12-17,,julia.stewart407@timstacos.com,2387464267,Y
+DF0408,Adrian,Rivera,ST038,Cashier,15.64,2024-12-16,,adrian.rivera408@timstacos.com,892-204-5076,Y
+DF0409,Victoria,Rodriguez,ST038,Cook,15.62,2024-12-29,2025-04-21,victoria.rodriguez409@timstacos.com,8025133736,N
+DF0410,Harper,Quinn,ST038,Cashier,15.18,2024-12-16,,harper.quinn410@timstacos.com,(545) 644-3192,Y
+DF0411,Wyatt,Walker,ST038,Cashier,15.04,2024-12-26,,wyatt.walker411@timstacos.com,613-219-4742,Y
+DF0412,Oscar,Carter,ST039,Manager,25.06,2024-12-12,,oscar.carter412@timstacos.com,747-838-1796,Y
+DF0413,Asher,Garcia,ST039,Assistant Manager,20.63,2025-01-01,,asher.garcia413@timstacos.com,318-626-8279,Y
+DF0414,Lola,Owens,ST039,Shift Lead,17.71,2024-12-28,,lola.owens414@timstacos.com,902-845-1152,Y
+DF0415,Natalia,Foster,ST039,Shift Lead,17.99,2024-12-24,,natalia.foster415@timstacos.com,(917) 340-7862,Y
+DF0416,Camila,Watson,ST039,Cashier,15.58,2024-12-29,,camila.watson416@timstacos.com,308-709-4254,Y
+DF0417,Samuel,Park,ST039,Cook,16.66,2024-12-26,2025-12-05,samuel.park417@timstacos.com,6195023627,N
+DF0418,Xavier,Lin,ST039,Cook,16.38,2024-12-17,,xavier.lin418@timstacos.com,2022132458,Y
+DF0419,Sofia,Zhang,ST039,Cashier,15.50,2024-12-28,,sofia.zhang419@timstacos.com,(998) 723-2229,Y
+DF0420,Caleb,Owens,ST039,Cashier,15.47,2024-12-18,2025-06-15,caleb.owens420@timstacos.com,(503) 470-8606,N
+DF0421,Valentina,Castillo,ST039,Cashier,15.78,2024-12-21,2025-04-13,valentina.castillo421@timstacos.com,(520) 636-2898,N
+DF0422,Gianna,Fischer,ST040,Manager,25.06,2024-12-22,,gianna.fischer422@timstacos.com,610-609-8479,Y
+DF0423,Jayden,Vargas,ST040,Assistant Manager,21.00,2024-12-12,,jayden.vargas423@timstacos.com,(370) 315-3171,Y
+DF0424,Aubrey,Jackson,ST040,Shift Lead,17.16,2024-12-14,,aubrey.jackson424@timstacos.com,7828948178,Y
+DF0425,Javier,Rogers,ST040,Shift Lead,17.92,2024-12-11,,javier.rogers425@timstacos.com,(944) 333-8914,Y
+DF0426,Carter,Singh,ST040,Cashier,15.16,2024-12-30,,carter.singh426@timstacos.com,521-212-9598,Y
+DF0427,Madison,Young,ST040,Cashier,14.84,2024-12-11,,madison.young427@timstacos.com,(731) 735-2560,Y
+DF0428,Paige,Nguyen,ST040,Cashier,15.22,2024-12-11,2025-05-30,paige.nguyen428@timstacos.com,(594) 352-1894,N
+DF0429,Leo,Tran,ST040,Cook,16.70,2024-12-27,,leo.tran429@timstacos.com,703-528-4946,Y
+DF0430,Grace,Chen,ST040,Cook,16.01,2024-12-15,,grace.chen430@timstacos.com,(612) 440-2291,Y
+DF0431,Kai,Reyes,ST037,Shift Lead,17.13,2025-11-11,,kai.reyes431@timstacos.com,(321) 709-1291,Y
+DF0432,Lola,Anderson,ST007,Shift Lead,17.62,2025-12-11,,lola.anderson432@timstacos.com,(293) 818-5990,Y
+DF0433,Isaiah,Rose,ST033,Cashier,15.48,2026-01-05,,isaiah.rose433@timstacos.com,(255) 428-8445,Y
+DF0434,Oscar,Thomas,ST022,Shift Lead,18.07,2025-10-30,,oscar.thomas434@timstacos.com,(316) 299-4633,Y
+DF0435,Savannah,Quinn,ST001,Cook,15.71,2026-01-19,,savannah.quinn435@timstacos.com,(760) 734-7125,Y
+DF0436,Christopher,Singh,ST007,Cashier,15.85,2025-11-08,,christopher.singh436@timstacos.com,(309) 460-4209,Y
+DF0437,Emma,Thompson,ST013,Cashier,15.90,2025-10-14,,emma.thompson437@timstacos.com,(395) 933-6536,Y
+DF0438,Stella,Grant,ST007,Shift Lead,17.07,2026-01-19,,stella.grant438@timstacos.com,(990) 661-8493,Y
+DF0439,Lily,Chen,ST038,Cashier,15.95,2025-03-03,,lily.chen439@timstacos.com,(766) 643-8912,Y
+DF0440,Paige,Hayes,ST033,Cashier,15.54,2025-08-13,,paige.hayes440@timstacos.com,(306) 596-6273,Y
+DF0441,Grace,Scott,ST033,Shift Lead,17.63,2025-09-21,,grace.scott441@timstacos.com,(551) 501-8419,Y
+DF0442,Violet,Watson,ST009,Cashier,15.12,2026-02-22,,violet.watson442@timstacos.com,(506) 918-9975,Y
+DF0443,Oscar,Quinn,ST021,Cashier,14.80,2026-01-14,,oscar.quinn443@timstacos.com,(903) 553-3173,Y
+DF0444,Lucas,Vargas,ST012,Cook,16.42,2025-08-28,,lucas.vargas444@timstacos.com,(796) 784-7839,Y
+DF0445,Scarlett,Bennett,ST035,Cook,16.75,2025-12-16,,scarlett.bennett445@timstacos.com,(735) 309-1414,Y
+DF0446,Elijah,Patel,ST025,Cashier,14.58,2025-06-09,,elijah.patel446@timstacos.com,(968) 364-5695,Y
+DF0447,Santiago,Quinn,ST017,Cashier,15.76,2026-02-17,,santiago.quinn447@timstacos.com,(408) 971-9866,Y
+DF0448,Maya,Yamamoto,ST003,Cook,16.63,2025-04-22,,maya.yamamoto448@timstacos.com,(429) 960-7371,Y
+DF0449,Zoe,Sanchez,ST016,Cook,16.39,2025-03-25,,zoe.sanchez449@timstacos.com,(596) 626-6122,Y
+DF0450,Elijah,Taylor,ST036,Cashier,14.52,2025-08-29,,elijah.taylor450@timstacos.com,(430) 848-7025,Y
+DF0451,Hannah,Thomas,ST038,Cashier,15.66,2025-06-08,,hannah.thomas451@timstacos.com,(381) 899-2220,Y
+DF0452,Javier,Castillo,ST012,Cashier,15.60,2025-05-01,,javier.castillo452@timstacos.com,(638) 485-5329,Y
+DF0453,Aaliyah,Roberts,ST009,Cashier,15.38,2025-07-09,,aaliyah.roberts453@timstacos.com,(677) 926-3536,Y
+DF0454,Asher,Ramos,ST003,Cashier,15.89,2025-12-31,,asher.ramos454@timstacos.com,(702) 786-6866,Y
+DF0455,Liam,Cooper,ST005,Cook,16.05,2025-07-15,,liam.cooper455@timstacos.com,(717) 363-7814,Y
+DF0456,Violet,Lopez,ST035,Shift Lead,17.14,2025-09-04,,violet.lopez456@timstacos.com,(879) 539-6424,Y
+DF0457,Lily,Tran,ST024,Cook,15.44,2026-02-21,,lily.tran457@timstacos.com,(774) 970-1144,Y
+DF0458,Maya,Nguyen,ST008,Cook,15.89,2026-01-23,,maya.nguyen458@timstacos.com,(240) 898-6258,Y
+DF0459,Owen,Phillips,ST025,Cashier,15.08,2026-02-12,,owen.phillips459@timstacos.com,(225) 729-7143,Y
+DF0460,Willow,Lee,ST033,Shift Lead,17.73,2025-10-15,,willow.lee460@timstacos.com,(528) 726-2349,Y
+DF0461,Lincoln,Anderson,ST007,Cashier,15.96,2025-12-01,,lincoln.anderson461@timstacos.com,(841) 267-4453,Y
+DF0462,Lincoln,Tanaka,ST014,Shift Lead,18.25,2025-09-16,,lincoln.tanaka462@timstacos.com,(862) 273-3519,Y
+DF0463,Brooklyn,Diaz,ST002,Shift Lead,18.08,2025-03-20,,brooklyn.diaz463@timstacos.com,(255) 382-5127,Y
+DF0464,Xavier,Park,ST036,Cashier,15.36,2025-08-17,,xavier.park464@timstacos.com,(617) 597-8391,Y
+DF0465,Nia,Grant,ST026,Shift Lead,17.47,2025-09-28,,nia.grant465@timstacos.com,(747) 206-2036,Y
+DF0466,Jacob,Walsh,ST038,Cashier,15.55,2025-04-07,,jacob.walsh466@timstacos.com,(308) 496-5937,Y
+DF0467,Javier,Scott,ST039,Cashier,14.92,2025-10-11,,javier.scott467@timstacos.com,(876) 231-8765,Y
+DF0468,Sarah,Wong,ST011,Cashier,14.70,2025-11-13,,sarah.wong468@timstacos.com,(502) 849-3360,Y
+DF0469,Lola,Yamamoto,ST020,Cook,16.91,2025-03-06,,lola.yamamoto469@timstacos.com,(344) 326-1684,Y
+DF0470,Hudson,Lin,ST001,Shift Lead,17.81,2025-04-13,,hudson.lin470@timstacos.com,(966) 959-6633,Y
+DF0471,Daniel,Jackson,ST014,Shift Lead,18.36,2026-02-20,,daniel.jackson471@timstacos.com,(388) 426-5140,Y
+DF0472,Theo,Chen,ST013,Cashier,14.77,2026-01-11,,theo.chen472@timstacos.com,(969) 762-8557,Y
+DF0473,Finn,Foster,ST036,Cashier,14.94,2025-05-27,,finn.foster473@timstacos.com,(402) 943-8982,Y
+DF0474,Sean,O'Brien,ST004,Cashier,15.25,2024-03-15,,sean.obrien474@timstacos.com,(919) 555-0142,Y
