@@ -18,11 +18,13 @@ We connect DBDeux to Snowflake with a private key. A programmatic access token o
 | Path | What it is | First used in |
 |---|---|---|
 | `setup/` | SQL scripts that prepare Snowflake and load the data | Module 1 |
-| `data/` | Two raw files: 40 stores and 49,929 rows of daily sales | Module 1 |
+| `data/` | 12 raw files. This course uses two of them: 40 stores and 49,929 rows of daily sales | Module 1 |
 | `dbt_project.yml` | The project's name and settings | Module 1 |
 | `models/staging/` | The source file, and our first model | Module 4 |
 | `models/reporting/` | Our business-ready table | Module 4 |
 | `models/semantic/` | The definitions of our metrics | Module 7 |
+
+The other ten files cover labor, menu, loyalty, promotions and dates. We load them now so the same raw database is ready for the dbt course that follows.
 
 ## Branches
 
