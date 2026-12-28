@@ -1,12 +1,15 @@
 -- =============================================================================
 -- DBDeux Data Engineer Quickstart: Snowflake setup (Module 1, Step 1.1)
 --
--- Run this once, in a training or trial account, as ACCOUNTADMIN.
+-- Use this if you have a new trial account, or if you are the Snowflake
+-- administrator preparing the course for a team. Run it once, as ACCOUNTADMIN.
+-- If someone has already prepared Snowflake for you, use 00_check_access.sql.
+--
 -- It creates only the objects listed here:
 --   1 warehouse   TACOS_TRAINING_WH
 --   2 databases   DLH_RAW_TIMS_TACOS, DLH_TIMS_TACOS_ANALYTICS
 --   1 role        TACOS_TRAINING_ROLE
---   1 user        TACOS_TRAINING_USER (for DBDeux, no password)
+--   1 user        TACOS_TRAINING_USER (for DBDeux, signs in with a private key)
 -- =============================================================================
 
 USE ROLE ACCOUNTADMIN;
