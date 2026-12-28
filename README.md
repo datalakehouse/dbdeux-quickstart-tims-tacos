@@ -4,6 +4,15 @@ This is the starter repo for the DBDeux Data Engineer Quickstart. We use it to t
 
 Click **Use this template** to make your own copy, then follow the course from Module 1.
 
+## Before you start
+
+You need a GitHub account, a DBDeux account, and Snowflake in one of these two states:
+
+- **A company account, already prepared.** Your Snowflake user can read the raw Tim's Tacos tables, and it can create schemas in an empty analytics database. You don't need a new account or a new user. Run `setup/00_check_access.sql` to confirm.
+- **No access yet.** Sign up for a Snowflake trial, then run `setup/01_setup_snowflake.sql` and `setup/02_load_raw_data.sql`. A Snowflake administrator can run the same two scripts to prepare a company account for a team.
+
+We connect DBDeux to Snowflake with a private key. A programmatic access token or OAuth also works. We don't use passwords.
+
 ## What is in here
 
 | Path | What it is | First used in |
