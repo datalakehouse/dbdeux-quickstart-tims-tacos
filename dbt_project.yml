@@ -1,0 +1,17 @@
+name: 'tims_tacos_quickstart'
+version: '1.0.0'
+config-version: 2
+
+# DBDeux builds the connection profile for us from the environment we select.
+# There is no profiles.yml in this repo, and there are no passwords.
+profile: 'tims_tacos_quickstart'
+
+model-paths: ["models"]
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  tims_tacos_quickstart:
+    staging:
+      +materialized: view
+    reporting:
+      +materialized: table

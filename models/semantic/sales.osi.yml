@@ -1,0 +1,40 @@
+# The meaning of our numbers, in one place. We finish this file in Module 7.
+version: '0.1'
+semantic_model:
+- name: tims_tacos_sales
+  description: Daily net sales for Tim's Tacos stores.
+  datasets:
+  - name: store_sales_daily
+    source: dlh_tims_tacos_analytics.analytics.bat_store_sales_daily
+    primary_key:
+    - store_id
+    - sales_date
+    description: One row per store per day.
+    fields:
+    - name: store_id
+      expression: store_id
+      type: dimension
+      data_type: STRING
+      label: Store ID
+    - name: store_name
+      expression: store_name
+      type: dimension
+      data_type: STRING
+      label: Store
+    - name: region
+      expression: region
+      type: dimension
+      data_type: STRING
+      label: Region
+    - name: sales_date
+      expression: sales_date
+      type: dimension
+      data_type: DATE
+      label: Sales Date
+      dimension:
+        is_time: true
+  metrics:
+  - name: net_sales
+    label: Net Sales
+    description: Sales after discounts, before tax.
+    expression: SUM(store_sales_daily.net_sales)
