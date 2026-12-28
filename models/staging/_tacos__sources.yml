@@ -12,16 +12,4 @@ sources:
           - name: STORE_ID
             description: The store's unique ID, such as ST001.
 
-      - name: SALES_DAILY
-        description: One row per store, day and part of the day. Some rows are repeated.
-        columns:
-          - name: TRANSACTION_DATE
-            description: The business date.
-          - name: STORE_ID
-            description: The store that made the sale. A few values are not in LOCATIONS.
-          - name: DAY_PART
-            description: Breakfast, Lunch or Dinner.
-          - name: NET_SALES
-            description: Sales after discounts, before tax.
-          - name: TICKET_COUNT
-            description: The number of orders.
+      # Module 4, Step 4.2: we add the SALES_DAILY table here.
