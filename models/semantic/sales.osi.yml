@@ -1,56 +1,68 @@
 # The meaning of our numbers, in one place.
 version: '0.1'
 semantic_model:
-- name: tims_tacos_sales
-  description: Daily net sales for Tim's Tacos stores.
-  datasets:
-  - name: store_sales_daily
-    source: dlh_tims_tacos_analytics.analytics.bat_store_sales_daily
-    primary_key:
-    - store_id
-    - sales_date
-    description: One row per store per day.
-    fields:
-    - name: store_id
-      expression: store_id
-      type: dimension
-      data_type: STRING
-      label: Store ID
-    - name: store_name
-      expression: store_name
-      type: dimension
-      data_type: STRING
-      label: Store
-    - name: region
-      expression: region
-      type: dimension
-      data_type: STRING
-      label: Region
-    - name: sales_date
-      expression: sales_date
-      type: dimension
-      data_type: DATE
-      label: Sales Date
-      dimension:
-        is_time: true
-  metrics:
-  - name: net_sales
-    label: Net Sales
-    description: Sales after discounts, before tax.
-    expression: SUM(store_sales_daily.net_sales)
-    ai_context:
-      synonyms:
-      - sales
-      - revenue
-  - name: tickets
-    label: Tickets
-    description: The number of orders.
-    expression: SUM(store_sales_daily.tickets)
-    ai_context:
-      synonyms:
-      - orders
-      - transactions
-  - name: average_ticket
-    label: Average Ticket
-    description: Net sales divided by tickets. Never an average of daily averages.
-    expression: SUM(store_sales_daily.net_sales) / NULLIF(SUM(store_sales_daily.tickets), 0)
+  - name: tims_tacos_sales
+    description: Daily net sales for Tim's Tacos stores.
+    datasets:
+      - name: store_sales_daily
+        source: dlh_tims_tacos_analytics.analytics.bat_store_sales_daily
+        primary_key:
+          - store_id
+          - sales_date
+        description: One row per store per day.
+        fields:
+          - name: store_id
+            expression: store_id
+            type: dimension
+            data_type: STRING
+            label: Store ID
+          - name: store_name
+            expression: store_name
+            type: dimension
+            data_type: STRING
+            label: Store
+          - name: region
+            expression: region
+            type: dimension
+            data_type: STRING
+            label: Region
+          - name: sales_date
+            expression: sales_date
+            type: dimension
+            data_type: DATE
+            label: Sales Date
+            dimension:
+              is_time: true
+          - name: net_sales
+            expression: net_sales
+            type: measure
+            data_type: NUMBER
+            aggregation: sum
+            label: Net Sales
+          - name: tickets
+            expression: tickets
+            type: measure
+            data_type: NUMBER
+            aggregation: sum
+            label: Tickets
+    metrics:
+      - name: net_sales
+        label: Net Sales
+        description: Sales after discounts, before tax.
+        expression: SUM(store_sales_daily.net_sales)
+        ai_context:
+          synonyms:
+            - sales
+            - revenue
+      - name: tickets
+        label: Tickets
+        description: The number of orders.
+        expression: SUM(store_sales_daily.tickets)
+        ai_context:
+          synonyms:
+            - orders
+            - transactions
+      - name: average_ticket
+        label: Average Ticket
+        description: Net sales divided by tickets. Never an average of daily averages.
+        expression: SUM(store_sales_daily.net_sales) / NULLIF(SUM(store_sales_daily.tickets), 0)
