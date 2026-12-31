@@ -1,4 +1,4 @@
--- One row per store, day and part of the day, with repeated rows removed.
+-- One row per store, day and part of the day, with duplicate rows removed.
 
 with source as (
 
