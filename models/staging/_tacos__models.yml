@@ -2,7 +2,7 @@ version: 2
 
 models:
   - name: stg_tacos__sales_daily
-    description: Daily sales by store and part of the day, with repeated rows removed.
+    description: Daily sales by store and part of the day, with duplicate rows removed.
     columns:
       - name: sales_daily_id
         description: Unique key made from the date, the store and the part of the day.
