@@ -13,7 +13,7 @@ sources:
             description: The store's unique ID, such as ST001.
 
       - name: SALES_DAILY
-        description: One row per store, day and part of the day. Some rows are repeated.
+        description: One row per store, day and part of the day. The raw data contains duplicate rows.
         columns:
           - name: TRANSACTION_DATE
             description: The business date.
