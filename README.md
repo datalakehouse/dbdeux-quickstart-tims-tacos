@@ -2,7 +2,7 @@
 
 This is the starter repo for the DBDeux Data Engineer Quickstart. We use it to turn raw restaurant sales into one trusted number: daily net sales by store.
 
-Click **Use this template** to make your own copy, then follow the course from Module 1.
+Click **Use this template** to create your own clone, then follow the course from Module 1.
 
 ## Before you start
 
